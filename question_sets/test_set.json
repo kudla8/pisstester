@@ -1,0 +1,68 @@
+[
+    {
+        "id": "1",
+        "type": "abcd",
+        "text": "Dobou „neoabsolutismu“ označujeme období",
+        "options": [
+        "Před nástupem císaře Ferdinanda I.",
+        "Po nástupu císaře Františka Josefa I.",
+        "Po nástupu císaře Ferdinanda I.",
+        "Před nástupem císaře Františka Josefa I."
+        ],
+        "correct": 1
+    },
+    {
+                    "id": "2",
+                    "type": "sort",
+                    "text": "Jak šly události polských dějin správně chronologicky",
+                    "items": [
+                    "Povstání Barské konfederace",
+                    "povstání Targowické konfederace",
+                    "Kosciuszkowo povstání",
+                    "Listopadové povstání",
+                    "Haličská řež",
+                    "Lednové povstání",
+                    "Varšavské povstání"
+                    ],
+                    "correctOrder": [
+                    "Povstání Barské konfederace",
+                    "povstání Targowické konfederace",
+                    "Kosciuszkowo povstání",
+                    "Listopadové povstání",
+                    "Haličská řež",
+                    "Lednové povstání",
+                    "Varšavské povstání"
+                    ]
+                },
+                 {
+                    "id": "3",
+                    "type": "match",
+                    "text": "Přiřaďte čísla a písmena mezi jmény a politickými stranami tak, aby k sobě patřila a vyjadřovala politické názory a příslušné osoby",
+                    "pairs": [
+                    {
+                        "left": "Ignaz Seipel",
+                        "right": "Křesťansko-sociální strana"
+                    },
+                    {
+                        "left": "Kurt Schuschnigg",
+                        "right": "Vlastenecká fronta"
+                    },
+                    {
+                        "left": "Engelbert Dollfuß",
+                        "right": "Vlastenecká fronta"
+                    },
+                    {
+                        "left": "Karl Renner",
+                        "right": "Rakouská sociální demokracie"
+                    },
+                    {
+                        "left": "Arthur Seyß-Inquart",
+                        "right": "nacista (NSDAP)"
+                    },
+                    {
+                        "left": "Otto Bauer",
+                        "right": "Rakouská sociální demokracie"
+                    }
+                    ]
+                }
+]

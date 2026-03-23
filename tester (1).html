@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webový Tester</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen py-8">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <h1 id="quiz-title" class="text-3xl font-bold text-center mb-8 text-gray-800"></h1>
+        
+        <div class="flex justify-center gap-2 mb-4 flex-wrap">
+            <button id="overview-btn" class="px-4 py-2 bg-purple-500 text-white rounded-lg hover:bg-purple-600">
+                Přehled otázek
+            </button>
+            <button id="random-btn" class="px-4 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600">
+                🎲 Náhodná otázka
+            </button>
+            <button id="clear-btn" class="px-4 py-2 bg-red-500 text-white rounded-lg hover:bg-red-600">
+                🗑️ Vymazat odpovědi
+            </button>
+        </div>
+        
+        <div id="quiz-container" class="bg-white rounded-lg shadow-lg p-6 mb-6">
+            <!-- Zde se budou vykreslovat otázky -->
+        </div>
+
+        <div id="check-result" class="mb-4"></div>
+
+        <div class="flex justify-between items-center mb-4">
+            <button id="prev-btn" class="px-6 py-2 bg-gray-500 text-white rounded-lg hover:bg-gray-600 disabled:opacity-50 disabled:cursor-not-allowed">
+                Předchozí
+            </button>
+            
+            <div class="text-gray-600">
+                <span id="question-counter">0 / 0</span>
+            </div>
+            
+            <button id="next-btn" class="px-6 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 disabled:opacity-50 disabled:cursor-not-allowed">
+                Další
+            </button>
+        </div>
+
+        <div id="overview-container" class="hidden bg-white rounded-lg shadow-lg p-6">
+            <h2 class="text-2xl font-bold mb-4 text-gray-800">Přehled otázek</h2>
+            <div id="overview-list" class="space-y-2"></div>
+            <button id="close-overview-btn" class="mt-4 px-6 py-2 bg-gray-500 text-white rounded-lg hover:bg-gray-600">
+                Zavřít přehled
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // JSON data vložená přímo do HTML (funguje i při otevření dvojklikem)
+        let quizData = {
+            "quizTitle": "Super Tester",
+            "questions": [
+  
+ 
+            ]
+        };
+
+        let currentQuestionIndex = 0;
+        // Ukládání odpovědí: { questionId: { answer: ..., isCorrect: boolean/null } }
+        let answers = {};
+
+        // Klíč pro localStorage
+        function getStorageKey() {
+            const title = (quizData && quizData.quizTitle) ? quizData.quizTitle : 'Super_Tester';
+            return 'quiz_answers_' + title.replace(/\s+/g, '_');
+        }
+
+        // Načtení odpovědí z localStorage
+        function loadAnswersFromStorage() {
+            try {
+                const saved = localStorage.getItem(getStorageKey());
+                if (saved) {
+                    answers = JSON.parse(saved);
+                }
+            } catch (error) {
+                console.error('Chyba při načítání z localStorage:', error);
+            }
+        }
+
+        // Uložení odpovědí do localStorage
+        function saveAnswersToStorage() {
+            try {
+                localStorage.setItem(getStorageKey(), JSON.stringify(answers));
+            } catch (error) {
+                console.error('Chyba při ukládání do localStorage:', error);
+            }
+        }
+
+        // Vymazání uložených odpovědí
+        function clearAnswers() {
+            if (confirm('Opravdu chcete vymazat všechny uložené odpovědi?')) {
+                answers = {};
+                localStorage.removeItem(getStorageKey());
+                location.reload(); // Obnovení stránky
+            }
+        }
+
+        // Zkusit otázku znovu (vymazat odpověď pro aktuální otázku)
+        function retryQuestion() {
+            const question = quizData.questions[currentQuestionIndex];
+            delete answers[question.id];
+            saveAnswersToStorage();
+            renderQuestion();
+            updateNavigation();
+            document.getElementById('check-result').innerHTML = '';
+        }
+
+        // Inicializace testeru
+        function initQuiz() {
+            loadAnswersFromStorage();
+            document.getElementById('quiz-title').textContent = quizData.quizTitle;
+            renderQuestion();
+            updateNavigation();
+            setupEventListeners();
+        }
+
+        async function loadExternalQuizData() {
+            try {
+                const response = await fetch('otazky_od_gemini.json', { cache: 'no-store' });
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+
+                const externalData = await response.json();
+                if (Array.isArray(externalData)) {
+                    quizData = {
+                        quizTitle: 'Otazky od Gemini',
+                        questions: externalData
+                    };
+                    return;
+                }
+
+                if (externalData && Array.isArray(externalData.questions)) {
+                    quizData = {
+                        quizTitle: externalData.quizTitle || 'Otazky od Gemini',
+                        questions: externalData.questions
+                    };
+                    return;
+                }
+
+                throw new Error('Invalid JSON format.');
+            } catch (error) {
+                console.error('Failed to load otazky_od_gemini.json', error);
+                document.getElementById('check-result').innerHTML =
+                    '<p class=\"text-yellow-700 p-3 bg-yellow-50 rounded\">Nepodarilo se nacist <code>otazky_od_gemini.json</code>. Otevri soubor pres lokalni server (napr. <code>python -m http.server</code>), ne pres dvojklik.</p>';
+            }
+        }
+
+        async function bootstrapQuiz() {
+            await loadExternalQuizData();
+            initQuiz();
+        }
+
+        // Nastavení event listenerů
+        function setupEventListeners() {
+            document.getElementById('overview-btn').addEventListener('click', showOverview);
+            document.getElementById('close-overview-btn').addEventListener('click', hideOverview);
+            document.getElementById('random-btn').addEventListener('click', goToRandomQuestion);
+            document.getElementById('clear-btn').addEventListener('click', clearAnswers);
+        }
+
+        // Hlavní funkce pro vykreslení otázky podle typu
+        function renderQuestion() {
+            if (!quizData || !quizData.questions || currentQuestionIndex >= quizData.questions.length) {
+                if (quizData && Array.isArray(quizData.questions) && quizData.questions.length === 0) {
+                    document.getElementById('quiz-container').innerHTML =
+                        '<p class=\"text-red-600 p-3 bg-red-50 rounded\">Seznam otazek je prazdny.</p>';
+                    document.getElementById('question-counter').textContent = '0 / 0';
+                }
+                return;
+            }
+
+            const question = quizData.questions[currentQuestionIndex];
+            const container = document.getElementById('quiz-container');
+            
+            // Aktualizace čítače
+            document.getElementById('question-counter').textContent = 
+                `${currentQuestionIndex + 1} / ${quizData.questions.length}`;
+
+            // Vykreslení podle typu otázky
+            switch (question.type) {
+                case 'abcd':
+                    renderABCD(question, container);
+                    break;
+                case 'sort':
+                    renderSort(question, container);
+                    break;
+                case 'match':
+                    renderMatch(question, container);
+                    break;
+                default:
+                    container.innerHTML = '<p class="text-red-500">Neznámý typ otázky</p>';
+            }
+        }
+
+        // Vykreslení otázky typu ABCD
+        function renderABCD(question, container) {
+            const savedAnswer = answers[question.id];
+            // Pokud byla zodpovězena špatně, zobraz jako novou otázku (bez výsledků)
+            const showResults = savedAnswer && savedAnswer.isCorrect === true;
+            const isWrong = savedAnswer && savedAnswer.isCorrect === false;
+            
+            let html = `
+                <h2 class="text-xl font-semibold mb-4 text-gray-800">${question.text}</h2>
+                <div class="space-y-3">
+            `;
+
+            question.options.forEach((option, index) => {
+                const isChecked = showResults && savedAnswer.answer === index;
+                const isCorrect = showResults && index === question.correct;
+                
+                let borderClass = 'border-gray-200';
+                if (showResults) {
+                    if (isCorrect) borderClass = 'border-green-500 bg-green-50';
+                    else if (index === question.correct) borderClass = 'border-green-300 bg-green-50';
+                }
+
+                html += `
+                    <label class="flex items-center p-4 border-2 ${borderClass} rounded-lg cursor-pointer hover:bg-gray-50 transition-colors">
+                        <input type="radio" name="answer" value="${index}" ${isChecked ? 'checked' : ''} ${showResults ? 'disabled' : ''} class="mr-3 w-5 h-5 text-blue-600">
+                        <span class="text-gray-700">${option}</span>
+                        ${showResults && index === question.correct ? '<span class="ml-auto text-green-600 font-bold">✓ Správně</span>' : ''}
+                    </label>
+                `;
+            });
+
+            html += '</div>';
+            if (!savedAnswer || !showResults) {
+                html += '<button id="check-btn" class="mt-4 px-6 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">Zkontrolovat</button>';
+            }
+            container.innerHTML = html;
+            
+            if (!savedAnswer || !showResults) {
+                document.getElementById('check-btn').addEventListener('click', () => checkAnswer(question));
+                
+                // Automatické ukládání nezkontrolovaných odpovědí
+                const radioInputs = container.querySelectorAll('input[name="answer"]');
+                radioInputs.forEach(input => {
+                    input.addEventListener('change', () => {
+                        const selectedValue = parseInt(input.value);
+                        answers[question.id] = {
+                            answer: selectedValue,
+                            isCorrect: isWrong ? false : null  // Zachovat status "špatně" pokud už byla zodpovězena špatně
+                        };
+                        saveAnswersToStorage();
+                    });
+                });
+            }
+        }
+
+        // Vykreslení otázky typu SORT
+        function renderSort(question, container) {
+            const savedAnswer = answers[question.id];
+            // Pokud byla zodpovězena špatně, zobraz jako novou otázku (bez výsledků)
+            const showResults = savedAnswer && savedAnswer.isCorrect === true;
+            const isWrong = savedAnswer && savedAnswer.isCorrect === false;
+            
+            let html = `
+                <h2 class="text-xl font-semibold mb-4 text-gray-800">${question.text}</h2>
+                <div id="sort-container" class="space-y-2 mb-4">
+            `;
+
+            // Pokud už byla zodpovězena správně, použij uložené pořadí, jinak náhodné
+            let itemsToShow;
+            if (showResults && savedAnswer.answer) {
+                itemsToShow = savedAnswer.answer;
+            } else {
+                itemsToShow = [...question.items].sort(() => Math.random() - 0.5);
+            }
+            
+            itemsToShow.forEach((item, index) => {
+                const isCorrect = showResults && question.correctOrder[index] === item;
+                
+                let borderClass = 'border-gray-200';
+                if (showResults) {
+                    if (isCorrect) borderClass = 'border-green-500 bg-green-50';
+                    else if (index < question.correctOrder.length && question.correctOrder[index] !== item) {
+                        // Nezobrazovat špatné, jen správné
+                    }
+                }
+
+                html += `
+                    <div class="sort-item flex items-center p-3 bg-gray-50 border-2 ${borderClass} rounded-lg ${showResults ? '' : 'cursor-move hover:bg-gray-100'} transition-colors" 
+                         data-item="${item}" draggable="${showResults ? 'false' : 'true'}">
+                        <svg class="w-5 h-5 mr-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"></path>
+                        </svg>
+                        <span class="text-gray-700">${item}</span>
+                        ${isCorrect ? '<span class="ml-auto text-green-600 font-bold">✓</span>' : ''}
+                    </div>
+                `;
+            });
+
+            html += '</div>';
+            html += '<p class="text-sm text-gray-500">Přetáhněte položky pro změnu pořadí</p>';
+            if (!savedAnswer || !showResults) {
+                html += '<button id="check-btn" class="mt-4 px-6 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">Zkontrolovat</button>';
+            }
+            container.innerHTML = html;
+
+            // Přidání drag and drop funkcionality
+            if (!savedAnswer || !showResults) {
+                setupSortable();
+                document.getElementById('check-btn').addEventListener('click', () => checkAnswer(question));
+            }
+        }
+
+        // Nastavení drag and drop pro sort otázky
+        function setupSortable() {
+            const container = document.getElementById('sort-container');
+            let draggedElement = null;
+            const question = quizData.questions[currentQuestionIndex];
+
+            container.querySelectorAll('.sort-item').forEach(item => {
+                item.addEventListener('dragstart', (e) => {
+                    draggedElement = item;
+                    item.style.opacity = '0.5';
+                });
+
+                item.addEventListener('dragend', () => {
+                    item.style.opacity = '1';
+                    
+                    // Automatické ukládání nezkontrolovaných odpovědí po změně pořadí
+                    const items = Array.from(container.querySelectorAll('.sort-item'));
+                    const currentOrder = items.map(item => item.dataset.item);
+                    const currentAnswer = answers[question.id];
+                    if (!currentAnswer || currentAnswer.isCorrect !== true) {
+                        // Zachovat status "špatně" pokud už byla zodpovězena špatně
+                        const isWrong = currentAnswer && currentAnswer.isCorrect === false;
+                        answers[question.id] = {
+                            answer: currentOrder,
+                            isCorrect: isWrong ? false : null
+                        };
+                        saveAnswersToStorage();
+                    }
+                });
+
+                item.addEventListener('dragover', (e) => {
+                    e.preventDefault();
+                    const afterElement = getDragAfterElement(container, e.clientY);
+                    if (afterElement == null) {
+                        container.appendChild(draggedElement);
+                    } else {
+                        container.insertBefore(draggedElement, afterElement);
+                    }
+                });
+            });
+        }
+
+        function getDragAfterElement(container, y) {
+            const draggableElements = [...container.querySelectorAll('.sort-item:not(.dragging)')];
+            
+            return draggableElements.reduce((closest, child) => {
+                const box = child.getBoundingClientRect();
+                const offset = y - box.top - box.height / 2;
+                
+                if (offset < 0 && offset > closest.offset) {
+                    return { offset: offset, element: child };
+                } else {
+                    return closest;
+                }
+            }, { offset: Number.NEGATIVE_INFINITY }).element;
+        }
+
+        // Vykreslení otázky typu MATCH
+        function renderMatch(question, container) {
+            const savedAnswer = answers[question.id];
+            // Pokud byla zodpovězena špatně, zobraz jako novou otázku (bez výsledků)
+            const showResults = savedAnswer && savedAnswer.isCorrect === true;
+            const isWrong = savedAnswer && savedAnswer.isCorrect === false;
+            
+            let html = `
+                <h2 class="text-xl font-semibold mb-4 text-gray-800">${question.text}</h2>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-3">
+                        <h3 class="font-semibold text-gray-700 mb-2">Levá strana</h3>
+            `;
+
+            // Náhodné pořadí pro levou stranu
+            const shuffledLeft = [...question.pairs].sort(() => Math.random() - 0.5);
+            const savedPairs = showResults && savedAnswer.answer ? new Map(savedAnswer.answer.map(p => [p.left, p.right])) : new Map();
+            
+            shuffledLeft.forEach((pair, index) => {
+                const isPaired = savedPairs.has(pair.left);
+                const pairedClass = isPaired ? 'opacity-50 line-through' : '';
+                html += `
+                    <div class="match-left p-3 bg-blue-50 border-2 border-blue-200 rounded-lg cursor-pointer hover:bg-blue-100 transition-colors ${pairedClass}" 
+                         data-left="${pair.left}" data-index="${index}">
+                        <span class="text-gray-700">${pair.left}</span>
+                    </div>
+                `;
+            });
+
+            html += `
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="font-semibold text-gray-700 mb-2">Pravá strana</h3>
+            `;
+
+            // Náhodné pořadí pro pravou stranu
+            const shuffledRight = question.pairs.map(p => p.right).sort(() => Math.random() - 0.5);
+            shuffledRight.forEach((right, index) => {
+                const isPaired = Array.from(savedPairs.values()).includes(right);
+                const pairedClass = isPaired ? 'opacity-50 line-through' : '';
+                html += `
+                    <div class="match-right p-3 bg-green-50 border-2 border-green-200 rounded-lg cursor-pointer hover:bg-green-100 transition-colors ${pairedClass}" 
+                         data-right="${right}" data-index="${index}">
+                        <span class="text-gray-700">${right}</span>
+                    </div>
+                `;
+            });
+
+            html += `
+                    </div>
+                </div>
+                <div id="match-pairs" class="mt-4 p-4 bg-gray-50 rounded-lg">
+                    <h3 class="font-semibold text-gray-700 mb-2">Přiřazené páry:</h3>
+                    <div id="pairs-list" class="space-y-2"></div>
+                </div>
+            `;
+
+            if (!savedAnswer || !showResults) {
+                html += '<button id="check-btn" class="mt-4 px-6 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600">Zkontrolovat</button>';
+            }
+            container.innerHTML = html;
+
+            // Přidání funkcionality pro přiřazování
+            setupMatch(question);
+            
+            if (!savedAnswer || !showResults) {
+                document.getElementById('check-btn').addEventListener('click', () => checkAnswer(question));
+            } else {
+                // Zobrazit výsledky kontroly jen pokud byla zodpovězena správně
+                showMatchResults(question, savedAnswer);
+            }
+        }
+
+        // Globální proměnná pro ukládání párů v match otázkách
+        let matchPairs = new Map();
+
+        // Nastavení funkcionality pro match otázky
+        function setupMatch(question) {
+            const leftItems = document.querySelectorAll('.match-left');
+            const rightItems = document.querySelectorAll('.match-right');
+            const pairsList = document.getElementById('pairs-list');
+            let selectedLeft = null;
+            let selectedRight = null;
+            matchPairs = new Map();
+            
+            // Obnovení uložených párů, pokud existují a byla zodpovězena správně
+            const savedAnswer = answers[question.id];
+            if (savedAnswer && savedAnswer.answer && savedAnswer.isCorrect === true) {
+                savedAnswer.answer.forEach(pair => {
+                    matchPairs.set(pair.left, pair.right);
+                });
+                updatePairsList();
+            }
+
+            leftItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    const leftValue = item.dataset.left;
+                    
+                    // Pokud už je tento pár přiřazen, odstraň ho
+                    if (matchPairs.has(leftValue)) {
+                        const rightValue = matchPairs.get(leftValue);
+                        matchPairs.delete(leftValue);
+                        
+                        // Obnovení zobrazení
+                        leftItems.forEach(i => {
+                            if (i.dataset.left === leftValue) {
+                                i.classList.remove('opacity-50', 'line-through');
+                            }
+                        });
+                        rightItems.forEach(i => {
+                            if (i.dataset.right === rightValue) {
+                                i.classList.remove('opacity-50', 'line-through');
+                            }
+                        });
+                        
+                        updatePairsList();
+                        return;
+                    }
+                    
+                    // Odstranění předchozího výběru
+                    leftItems.forEach(i => i.classList.remove('ring-4', 'ring-blue-400'));
+                    rightItems.forEach(i => i.classList.remove('ring-4', 'ring-green-400'));
+                    
+                    item.classList.add('ring-4', 'ring-blue-400');
+                    selectedLeft = leftValue;
+                    
+                    // Pokud je vybrána i pravá strana, vytvoř pár
+                    if (selectedRight) {
+                        createPair(selectedLeft, selectedRight);
+                    }
+                });
+            });
+
+            rightItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    const rightValue = item.dataset.right;
+                    
+                    // Zkontroluj, zda už není přiřazena jinému páru
+                    let isAlreadyPaired = false;
+                    matchPairs.forEach((val, key) => {
+                        if (val === rightValue) {
+                            isAlreadyPaired = true;
+                            // Odstraň existující pár
+                            matchPairs.delete(key);
+                            leftItems.forEach(i => {
+                                if (i.dataset.left === key) {
+                                    i.classList.remove('opacity-50', 'line-through');
+                                }
+                            });
+                            rightItems.forEach(i => {
+                                if (i.dataset.right === rightValue) {
+                                    i.classList.remove('opacity-50', 'line-through');
+                                }
+                            });
+                        }
+                    });
+                    
+                    if (isAlreadyPaired) {
+                        updatePairsList();
+                    }
+                    
+                    // Odstranění předchozího výběru
+                    leftItems.forEach(i => i.classList.remove('ring-4', 'ring-blue-400'));
+                    rightItems.forEach(i => i.classList.remove('ring-4', 'ring-green-400'));
+                    
+                    item.classList.add('ring-4', 'ring-green-400');
+                    selectedRight = rightValue;
+                    
+                    // Pokud je vybrána i levá strana, vytvoř pár
+                    if (selectedLeft) {
+                        createPair(selectedLeft, selectedRight);
+                    }
+                });
+            });
+
+            function createPair(left, right) {
+                matchPairs.set(left, right);
+                
+                // Označení jako přiřazené
+                leftItems.forEach(item => {
+                    if (item.dataset.left === left) {
+                        item.classList.add('opacity-50', 'line-through');
+                        item.classList.remove('ring-4', 'ring-blue-400');
+                    }
+                });
+                
+                rightItems.forEach(item => {
+                    if (item.dataset.right === right) {
+                        item.classList.add('opacity-50', 'line-through');
+                        item.classList.remove('ring-4', 'ring-green-400');
+                    }
+                });
+                
+                selectedLeft = null;
+                selectedRight = null;
+                updatePairsList();
+            }
+
+            function updatePairsList() {
+                const pairsList = document.getElementById('pairs-list');
+                if (matchPairs.size === 0) {
+                    pairsList.innerHTML = '<p class="text-gray-500 text-sm">Zatím nejsou přiřazeny žádné páry</p>';
+                    return;
+                }
+                
+                let html = '';
+                matchPairs.forEach((right, left) => {
+                    html += `
+                        <div class="flex items-center justify-between p-2 bg-white rounded border border-gray-200">
+                            <span class="text-gray-700">${left}</span>
+                            <span class="text-gray-400 mx-2">→</span>
+                            <span class="text-gray-700">${right}</span>
+                        </div>
+                    `;
+                });
+                pairsList.innerHTML = html;
+                
+                // Automatické ukládání nezkontrolovaných odpovědí pro match otázky
+                const answerPairs = Array.from(matchPairs.entries()).map(([left, right]) => ({ left, right }));
+                const currentAnswer = answers[question.id];
+                if (!currentAnswer || currentAnswer.isCorrect !== true) {
+                    // Zachovat status "špatně" pokud už byla zodpovězena špatně
+                    const isWrong = currentAnswer && currentAnswer.isCorrect === false;
+                    answers[question.id] = {
+                        answer: answerPairs,
+                        isCorrect: isWrong ? false : null
+                    };
+                    saveAnswersToStorage();
+                }
+            }
+            
+        }
+
+        // Získání odpovědi uživatele pro aktuální otázku
+        function getUserAnswer(question) {
+            switch (question.type) {
+                case 'abcd':
+                    const selected = document.querySelector('input[name="answer"]:checked');
+                    return selected ? parseInt(selected.value) : null;
+                case 'sort':
+                    const items = Array.from(document.querySelectorAll('.sort-item'));
+                    return items.map(item => item.dataset.item);
+                case 'match':
+                    // Použijeme globální matchPairs
+                    const answerPairs = Array.from(matchPairs.entries()).map(([left, right]) => ({ left, right }));
+                    return answerPairs.length > 0 ? answerPairs : null;
+                default:
+                    return null;
+            }
+        }
+
+        // Kontrola správnosti odpovědi
+        function checkAnswer(question) {
+            const userAnswer = getUserAnswer(question);
+            
+            if (userAnswer === null) {
+                document.getElementById('check-result').innerHTML = 
+                    '<p class="text-red-500 p-3 bg-red-50 rounded">Prosím, vyberte odpověď!</p>';
+                return;
+            }
+
+            let isCorrect = false;
+
+            switch (question.type) {
+                case 'abcd':
+                    isCorrect = userAnswer === question.correct;
+                    break;
+                case 'sort':
+                    isCorrect = JSON.stringify(userAnswer) === JSON.stringify(question.correctOrder);
+                    break;
+                case 'match':
+                    if (userAnswer.length !== question.pairs.length) {
+                        isCorrect = false;
+                    } else {
+                        isCorrect = question.pairs.every(correctPair => {
+                            return userAnswer.some(userPair => 
+                                userPair.left === correctPair.left && 
+                                userPair.right === correctPair.right
+                            );
+                        });
+                    }
+                    break;
+            }
+
+            // Uložení odpovědi
+            answers[question.id] = {
+                answer: userAnswer,
+                isCorrect: isCorrect
+            };
+
+            // Uložení do localStorage
+            saveAnswersToStorage();
+
+            // Zobrazení výsledku
+            const resultDiv = document.getElementById('check-result');
+            if (isCorrect) {
+                resultDiv.innerHTML = 
+                    '<p class="text-green-600 p-3 bg-green-50 rounded font-semibold">✓ Správně! Výborně!</p>';
+            } else {
+                resultDiv.innerHTML = 
+                    '<p class="text-red-600 p-3 bg-red-50 rounded font-semibold">✗ Špatně. Zkuste to znovu.</p>';
+            }
+
+            // Znovu vykreslit otázku s výsledky
+            renderQuestion();
+        }
+
+        // Zobrazení přehledu otázek
+        function showOverview() {
+            const overviewContainer = document.getElementById('overview-container');
+            const overviewList = document.getElementById('overview-list');
+            const quizContainer = document.getElementById('quiz-container');
+            
+            quizContainer.classList.add('hidden');
+            overviewContainer.classList.remove('hidden');
+            
+            let html = '<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">';
+            
+            quizData.questions.forEach((question, index) => {
+                const answer = answers[question.id];
+                let status = 'Nezodpovězeno';
+                let bgClass = 'bg-gray-100 border-gray-300';
+                let icon = '○';
+                
+                if (answer) {
+                    if (answer.isCorrect === true) {
+                        status = 'Správně';
+                        bgClass = 'bg-green-100 border-green-500';
+                        icon = '✓';
+                    } else if (answer.isCorrect === false) {
+                        status = 'Špatně';
+                        bgClass = 'bg-red-100 border-red-500';
+                        icon = '✗';
+                    } else {
+                        status = 'Odpovězeno (nekontrolováno)';
+                        bgClass = 'bg-yellow-100 border-yellow-500';
+                        icon = '?';
+                    }
+                }
+                
+                html += `
+                    <div class="p-3 border-2 ${bgClass} rounded-lg cursor-pointer hover:opacity-80 transition-opacity" 
+                         onclick="goToQuestion(${index})">
+                        <div class="flex items-center justify-between">
+                            <span class="font-semibold">${index + 1}. ${question.text.substring(0, 30)}${question.text.length > 30 ? '...' : ''}</span>
+                            <span class="text-2xl">${icon}</span>
+                        </div>
+                        <div class="text-sm mt-1 text-gray-600">${status}</div>
+                    </div>
+                `;
+            });
+            
+            html += '</div>';
+            overviewList.innerHTML = html;
+        }
+
+        // Skrytí přehledu
+        function hideOverview() {
+            const overviewContainer = document.getElementById('overview-container');
+            const quizContainer = document.getElementById('quiz-container');
+            
+            overviewContainer.classList.add('hidden');
+            quizContainer.classList.remove('hidden');
+        }
+
+        // Přejít na konkrétní otázku (globální pro onclick)
+        window.goToQuestion = function(index) {
+            currentQuestionIndex = index;
+            hideOverview();
+            renderQuestion();
+            updateNavigation();
+            document.getElementById('check-result').innerHTML = '';
+        }
+
+        // Přejít na náhodnou otázku (z nedělaných nebo špatně zodpovězených)
+        function goToRandomQuestion() {
+            const availableQuestions = [];
+            
+            quizData.questions.forEach((question, index) => {
+                const answer = answers[question.id];
+                // Přidat otázku, pokud není zodpovězena nebo je zodpovězena špatně
+                if (!answer || answer.isCorrect === false) {
+                    availableQuestions.push(index);
+                }
+            });
+            
+            if (availableQuestions.length === 0) {
+                document.getElementById('check-result').innerHTML = 
+                    '<p class="text-blue-500 p-3 bg-blue-50 rounded">Všechny otázky jsou již zodpovězeny správně! 🎉</p>';
+                return;
+            }
+            
+            const randomIndex = availableQuestions[Math.floor(Math.random() * availableQuestions.length)];
+            currentQuestionIndex = randomIndex;
+            renderQuestion();
+            updateNavigation();
+            document.getElementById('check-result').innerHTML = '';
+        }
+
+        // Aktualizace navigačních tlačítek
+        function updateNavigation() {
+            if (!quizData || !quizData.questions) return;
+
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+
+            prevBtn.disabled = currentQuestionIndex === 0;
+            nextBtn.disabled = currentQuestionIndex >= quizData.questions.length - 1;
+        }
+
+        // Event listenery pro navigaci
+        document.getElementById('prev-btn').addEventListener('click', () => {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                renderQuestion();
+                updateNavigation();
+            }
+        });
+
+        document.getElementById('next-btn').addEventListener('click', () => {
+            if (quizData && currentQuestionIndex < quizData.questions.length - 1) {
+                currentQuestionIndex++;
+                renderQuestion();
+                updateNavigation();
+            }
+        });
+
+        // Inicializace při načtení stránky
+        bootstrapQuiz();
+    </script>
+</body>
+</html>
+

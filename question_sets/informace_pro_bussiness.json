@@ -1,0 +1,5189 @@
+[
+  {
+    "id": "0",
+    "type": "abcd",
+    "text": "Data can best be described as:",
+    "options": [
+      "information",
+      "wisdom",
+      "knowledge",
+      "raw symbols (unconnected facts)",
+      "software"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "1",
+    "type": "abcd",
+    "text": "Data that has been processed into something useful is:",
+    "options": [
+      "raw data",
+      "information",
+      "knowledge",
+      "wisdom",
+      "hardware"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "2",
+    "type": "abcd",
+    "text": "What is the difference between data and information?",
+    "options": [
+      "Data is stored, information is not.",
+      "Information is knowledge, data is not.",
+      "Data is raw and is converted to information once it has been processed.",
+      "Data must be numbers, information must be text.",
+      "They are the same thing"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "3",
+    "type": "abcd",
+    "text": "Knowledge can best be described as:",
+    "options": [
+      "data",
+      "a person, place or thing",
+      "information that is applied to some decision or action",
+      "the description of information",
+      "stored data"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "4",
+    "type": "abcd",
+    "text": "Wisdom involves:",
+    "options": [
+      "age and life experience",
+      "formal education",
+      "using knowledge for the greater good",
+      "using consultants",
+      "reviewing data"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "5",
+    "type": "abcd",
+    "text": "When considering data, information, knowledge and wisdom as a hierarchy, which of these is deeper and more uniquely human?",
+    "options": [
+      "Wisdom",
+      "Data",
+      "Information",
+      "Knowledge",
+      "None of the above"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "6",
+    "type": "abcd",
+    "text": "The hardware, software and media used to store, organize, retrieve and communicate information is known as",
+    "options": [
+      "information systems",
+      "usefulness",
+      "connectedness",
+      "data",
+      "information technology"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "7",
+    "type": "abcd",
+    "text": "What is information technology?",
+    "options": [
+      "The hardware used in an organization",
+      "The hardware, software and media used to store, organize, retrieve and communicate information",
+      "An information system",
+      "Applying technology to organizations",
+      "Applying technology to systems"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "8",
+    "type": "abcd",
+    "text": "What is the hardware, software and media used to store, organize, retrieve and communicate information called?",
+    "options": [
+      "Information systems",
+      "Hardware",
+      "Software",
+      "Information technology",
+      "Usefulness"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "9",
+    "type": "abcd",
+    "text": "Information systems enable users to",
+    "options": [
+      "research alternative solutions",
+      "identify business strategic solutions",
+      "share information rapidly",
+      "store data",
+      "connect and process data to help with management decision making"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "10",
+    "type": "abcd",
+    "text": "Two important concepts that are framed by understanding the DIK hierarchy are:",
+    "options": [
+      "time and location",
+      "news and opinion",
+      "relevance and timeliness",
+      "connectedness and usefulness",
+      "intelligence and data"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "11",
+    "type": "abcd",
+    "text": "combines bits of data giving the data some context and meaning.",
+    "options": [
+      "Identifying subsystems",
+      "Labeling relationships",
+      "Connecting data elements",
+      "Developing scenarios",
+      "Correcting errors"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "12",
+    "type": "abcd",
+    "text": "To be useful, information is which leads and to knowledge.",
+    "options": [
+      "understood, explained",
+      "interpreted, applied",
+      "complete, evaluated",
+      "reviewed, approved",
+      "identified, dissected"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "13",
+    "type": "abcd",
+    "text": "The ability to efficiently and effectively determine what information is needed, then access, evaluate, use, and manage that information in an ethical manner is",
+    "options": [
+      "information systems",
+      "information technology",
+      "information literacy",
+      "connectedness and usefulness",
+      "information knowledge"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "14",
+    "type": "abcd",
+    "text": "What are the three main purposes that all business use information for?",
+    "options": [
+      "Reading, writing, and arithmetic",
+      "Communications, process support, and decision-making",
+      "Data, storage, and hardware",
+      "Software, communications, and process support",
+      "Decision-making, software, and hardware"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "15",
+    "type": "abcd",
+    "text": ". A set of coordinated activities that lead to a specific goal or outcome is known as:",
+    "options": [
+      "business process",
+      "rules",
+      "strategic goals",
+      "management directives",
+      "vision"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "16",
+    "type": "abcd",
+    "text": ". Decision making involves choosing alternatives. Making this choice requires",
+    "options": [
+      "researching every available source",
+      "information about the alternatives",
+      "reviewing unsolicited information",
+      "full knowledge of all available options",
+      "input from management"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "17",
+    "type": "abcd",
+    "text": "Individuals in information systems careers",
+    "options": [
+      "design, build, support or manage information systems",
+      "create, and develop websites",
+      "define organization vision",
+      "purchase hardware",
+      "maintain databases"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "18",
+    "type": "abcd",
+    "text": "People in careers use systems to retrieve, report on and analyze information contained in systems.",
+    "options": [
+      "information systems",
+      "information research",
+      "information analysis",
+      "insurance adjusters",
+      "accounting and finance"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "19",
+    "type": "abcd",
+    "text": "Which part of an \"information system\" is the most critical?",
+    "options": [
+      "The system",
+      "The data",
+      "The knowledge",
+      "The information",
+      "The technology"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "20",
+    "type": "abcd",
+    "text": "What is believed to be the most critical skill for the future?",
+    "options": [
+      "Information literacy",
+      "Wise decision making",
+      "Information management",
+      "Knowledge management",
+      "Information discovery"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "21",
+    "type": "abcd",
+    "text": "___ is a process by which information is exchanged between individuals through a common system of symbols, signs, or behavior.",
+    "options": [
+      "Communication",
+      "Knowledge sharing",
+      "Text messaging",
+      "Language",
+      "Information Literacy"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "22",
+    "type": "abcd",
+    "text": "Which of the following is information that is applied to some decision or action?",
+    "options": [
+      "Data",
+      "Knowledge",
+      "Wisdom",
+      "Decision making",
+      "Information literacy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "23",
+    "type": "abcd",
+    "text": "Which of the following refers to using knowledge for the greater good?",
+    "options": [
+      "Data processing",
+      "Ethics",
+      "Information literacy",
+      "Decision making",
+      "Wisdom"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "24",
+    "type": "abcd",
+    "text": "___ enable users to connect and process data to help with management decision making.",
+    "options": [
+      "Decision making tools",
+      "Information systems",
+      "Information technologies",
+      "Knowledge management systems",
+      "Expert systems"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "25",
+    "type": "abcd",
+    "text": "An information system is a combination of ___ and processes.",
+    "options": [
+      "numbers, letters, symbols",
+      "technology, data, people",
+      "protocol, resources, memory",
+      "adaptation, data, people",
+      "processes, technology, data"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "26",
+    "type": "abcd",
+    "text": "An information system is directed towards the ___, organization, retrieval and communication of information.",
+    "options": [
+      "validity, collection, standardization",
+      "design, manipulation, administration",
+      "collection, manipulation, storage",
+      "authority, usefulness, intelligence",
+      "collection, progression, usefulness"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "27",
+    "type": "abcd",
+    "text": "A set of interacting components, working together to form a complex, integrated whole in order to achieve some goal by taking inputs and processing them to produce outputs is known as a(n) ___",
+    "options": [
+      "data",
+      "component",
+      "information",
+      "process",
+      "system"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "28",
+    "type": "abcd",
+    "text": "A ___ is an element of a system. For example, a television might be a part of a home entertainment system.",
+    "options": [
+      "component",
+      "piece",
+      "section",
+      "unit",
+      "particle"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "29",
+    "type": "abcd",
+    "text": "___ can take many different forms ranging from human organs to computer software.",
+    "options": [
+      "Data",
+      "Components",
+      "Information",
+      "Subsystem",
+      "Interchange"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "30",
+    "type": "abcd",
+    "text": "The goal of a system is achieved by",
+    "options": [
+      "adding steps to a simple process",
+      "taking inputs and processing them to produce outputs",
+      "organizing information into databases",
+      "removing information that is old or stale",
+      "none of the above"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "31",
+    "type": "abcd",
+    "text": "The process by which a system regulates itself by monitoring its own output is",
+    "options": [
+      "interchange",
+      "transfer",
+      "feedback",
+      "serial",
+      "interface"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "32",
+    "type": "abcd",
+    "text": "An open system is a system that",
+    "options": [
+      "requires specific input",
+      "can be used by any user",
+      "uses cross-functional models",
+      "increases validity",
+      "interacts with its environment"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "33",
+    "type": "abcd",
+    "text": "A subsystem is a system that is",
+    "options": [
+      "under review for errors",
+      "part of a larger system",
+      "located under the original system",
+      "not fully tested",
+      "allows for interaction with other systems"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "34",
+    "type": "abcd",
+    "text": "___ is the idea that in an open system there are many different paths to the final outcome.",
+    "options": [
+      "Equifinality",
+      "Open source",
+      "Random access",
+      "Multiple paths",
+      "Closed destination"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "35",
+    "type": "abcd",
+    "text": "___ is a set of functions intended to ensure the proper operation of a system.",
+    "options": [
+      "Initialization",
+      "Control",
+      "Feedback",
+      "Formatting",
+      "Decision making"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "36",
+    "type": "abcd",
+    "text": "What is the most important component of any information system?",
+    "options": [
+      "Hardware",
+      "Software",
+      "Business rule",
+      "People",
+      "Feedback"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "37",
+    "type": "abcd",
+    "text": "It is important to realize that an information system does not require a(n)",
+    "options": [
+      "person",
+      "computer",
+      "input",
+      "output",
+      "process"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "38",
+    "type": "abcd",
+    "text": "Information systems include the following operations:",
+    "options": [
+      "resource, format, transfer, storage, processing",
+      "format, input, transfer, interface, control",
+      "input, interface, memory, processing, control",
+      "operating system, application software, random access memory",
+      "input, processing, storage, output, control"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "39",
+    "type": "abcd",
+    "text": "What are the six critical elements of an information system?",
+    "options": [
+      "Data, hardware, software, communication media, procedures, people",
+      "Money, technology, people, opportunity, planning, implementation",
+      "Data, systems, peripherals, hardware, decisions, people",
+      "Location, collection, openness, management, procedures, authority",
+      "Technology, management, executives, organization, departments, communication"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "40",
+    "type": "abcd",
+    "text": "Operating systems such as Windows and Linux are examples of what type of software?",
+    "options": [
+      "Process software",
+      "Manufacturing software",
+      "Application software",
+      "Enterprise resource software",
+      "Systems software"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "41",
+    "type": "abcd",
+    "text": "While using word processing software to type your paper for an English course you realize that you are actually using ___ software to complete your work.",
+    "options": [
+      "data",
+      "systems",
+      "anti virus",
+      "application",
+      "instant messaging"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "42",
+    "type": "abcd",
+    "text": "While waiting tables at a local restaurant, your last table ordered steak, lobster, and two soft drinks. Which elements of the restaurant information system would these items most likely be?",
+    "options": [
+      "Hardware",
+      "Software",
+      "Procedures",
+      "Data",
+      "Communications media"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "43",
+    "type": "abcd",
+    "text": "___ serves as facts that are manipulated by the system to produce information.",
+    "options": [
+      "Hardware",
+      "Data",
+      "Software",
+      "Procedures",
+      "Communications media"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "44",
+    "type": "abcd",
+    "text": "The ___ performs computations, stores the data and software used by the system, displays information and provides the platform for users to interact with the system.",
+    "options": [
+      "person",
+      "software",
+      "hardware",
+      "information",
+      "operating system"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "45",
+    "type": "abcd",
+    "text": "The ___ controls the operation of the computer, including how the data are retrieved, manipulated and communicated.",
+    "options": [
+      "person",
+      "software",
+      "data",
+      "hardware",
+      "business rule"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "46",
+    "type": "abcd",
+    "text": "When sitting at the coffee shop on campus, you connect to the wireless network so that you can research a project for management class. What element of an information system is the wireless connection?",
+    "options": [
+      "Data",
+      "People",
+      "Software",
+      "Communication media",
+      "Hardware"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "47",
+    "type": "abcd",
+    "text": "A statement that defines or constrains an aspect of a business with the intent of controlling behaviors within the business is called a(n)",
+    "options": [
+      "business law",
+      "information system",
+      "business rule",
+      "organization",
+      "common sense"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "48",
+    "type": "abcd",
+    "text": "While placing an order on Amazon.com for your favorite movie, you find that you are not able to add the DVD to your cart because no more DVDs are in inventory. This is an example of ___ in action.",
+    "options": [
+      "inputs",
+      "opportunity",
+      "technology",
+      "databases",
+      "business rules"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "49",
+    "type": "abcd",
+    "text": "What are the four categories of change that information systems enable within an organization?",
+    "options": [
+      "Process improvements, automation, control, information flow",
+      "Database, system software, feedback, integration",
+      "Input, storage, business rules, output",
+      "Electronic Data Interchange, feedback, system, subsystem",
+      "Business rules, control, equifinality, open system"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "50",
+    "type": "abcd",
+    "text": "Online course registration and airline check-in kiosks are examples of",
+    "options": [
+      "business rules",
+      "storage",
+      "workflow system",
+      "data",
+      "customer self service"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "51",
+    "type": "abcd",
+    "text": "Online registration verifies that you meet all prerequisites of a particular course before you can successfully register for the course. This information system is using ___ to ensure that business rules are followed.",
+    "options": [
+      "a workflow system",
+      "personal applications",
+      "control",
+      "motivation",
+      "functional systems"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "52",
+    "type": "abcd",
+    "text": "To purchase office supplies for your office, a request is made for supplies in an information system. This system notifies your immediate supervisor that an order is waiting for his/her approval. If the order is approved, it is forwarded to the appropriate vendor and you are notified that the order is placed. What type of organizational change has this information system allowed for?",
+    "options": [
+      "Knowledge",
+      "Control",
+      "Business process",
+      "Information flow",
+      "Integration"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "53",
+    "type": "abcd",
+    "text": "Every two weeks you receive a paycheck at work. Your pay is based on the hours that you have tracked. At the end of the pay period the hours worked for everyone are gathered and processed. What type of information system is this?",
+    "options": [
+      "Personal application",
+      "Functional and management information system",
+      "Integrated enterprise system",
+      "Global system",
+      "Transaction processing system"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "54",
+    "type": "abcd",
+    "text": "A thermostat reaches a certain temperature and sends a signal to the air conditioner to begin cooling the room. Sending the signal to the air conditioner is known as what?",
+    "options": [
+      "Information flow",
+      "Feedback",
+      "Control",
+      "Information",
+      "A process"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "55",
+    "type": "abcd",
+    "text": "___ controls the operation of the computer, including how the data are retrieved, manipulated, and communicated.",
+    "options": [
+      "Information",
+      "A person",
+      "Data",
+      "Hardware",
+      "Software"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "56",
+    "type": "abcd",
+    "text": "Which of the following is not a way that information systems help businesses cope with the ever-increasing amount of information?",
+    "options": [
+      "They help gather large amounts of data quickly, easily, and reliably.",
+      "They allow businesses to store and organize very large amounts of data.",
+      "They perform their data manipulations quickly, accurately, and consistently.",
+      "They eliminate the human component from the system.",
+      "They retrieve and output information in a variety of forms, as determined by the user."
+    ],
+    "correct": 3
+  },
+  {
+    "id": "57",
+    "type": "abcd",
+    "text": "When filling up with gasoline today, most people complete their entire transaction at the pump. This includes paying for the transaction, filling the vehicle up with fuel, and receiving a receipt for their transaction. What type of organizational change has this information system allowed for?",
+    "options": [
+      "[missing option in original text]",
+      "Automation",
+      "Control",
+      "Business process",
+      "Integration"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "58",
+    "type": "abcd",
+    "text": "___ refers to the structured, electronic transmission of data between organizations.",
+    "options": [
+      "Electronic funds transfer",
+      "Electronic data interchange",
+      "Extensible markup language",
+      "Information flow",
+      "Integrated communication"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "59",
+    "type": "abcd",
+    "text": "___ refers to a set of devices and protocols that enable computers to communicate with each other.",
+    "options": [
+      "Communication media",
+      "Unified communications",
+      "Integrated networking",
+      "Internet protocol",
+      "Instant messaging"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "60",
+    "type": "abcd",
+    "text": "What is the systematic determination of the merit and worth of information?",
+    "options": [
+      "Information evaluation",
+      "Information credit",
+      "Credibility",
+      "Bibliography",
+      "Strategic systems"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "61",
+    "type": "abcd",
+    "text": "In business, we often use information to reduce",
+    "options": [
+      "uncertainty",
+      "clutter",
+      "information overload",
+      "credibility",
+      "data"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "62",
+    "type": "abcd",
+    "text": "One study estimated that on average bad information costs businesses up to ___ of their revenue.",
+    "options": [
+      "75%",
+      "3%",
+      "25%",
+      "12%",
+      "40%"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "63",
+    "type": "abcd",
+    "text": "The more uncertainty there may be around a decision, the more ___ we seek to reduce that uncertainty.",
+    "options": [
+      "inconsistency",
+      "information",
+      "data",
+      "reports",
+      "help"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "64",
+    "type": "abcd",
+    "text": "All of the following are tips for evaluating an applicant's resume except:",
+    "options": [
+      "Seek out additional references through contacts within the organization",
+      "Perform a Web search of the candidate",
+      "Hire a company to conduct background searches on all of your applicants",
+      "Look for inconsistencies",
+      "Ask the applicant for specific dates of employment and verify these dates"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "65",
+    "type": "abcd",
+    "text": "___ is being faced with more information than we can effectively process.",
+    "options": [
+      "Filtering",
+      "Withdrawal",
+      "Information overload",
+      "Strategic systems",
+      "Inconsistent data"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "66",
+    "type": "abcd",
+    "text": "Which of the following is not a reason that managers gather information?",
+    "options": [
+      "To justify decisions",
+      "To verify previously-acquired information",
+      "In a belief that more information improves decision making",
+      "To maintain unsolicited information",
+      "In the belief that the information may be useful later"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "67",
+    "type": "abcd",
+    "text": "What are two strategies for dealing with information overload?",
+    "options": [
+      "Ignoring and reading",
+      "Picking and choosing",
+      "Reducing and ranking",
+      "Filtering and withdrawal",
+      "None of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "68",
+    "type": "abcd",
+    "text": "Disconnecting yourself from information sources such as email, web, and TV is known as",
+    "options": [
+      "picking",
+      "choosing",
+      "reducing",
+      "filtering",
+      "withdrawing"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "69",
+    "type": "abcd",
+    "text": "While researching a paper for history class, you become completely overwhelmed with your search in the library. You decide that instead of a general Google search, you will only use sources from a database devoted strictly to history articles. What strategy for dealing with information overload can this be most likely compared to?",
+    "options": [
+      "Research",
+      "Filtering",
+      "Dismissing",
+      "Withdrawing",
+      "Dissection"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "70",
+    "type": "abcd",
+    "text": "Using filtering as a strategy to deal with information overload requires",
+    "options": [
+      "disconnecting from sources of information completely",
+      "using Wikipedia to verify information",
+      "reviewing all unsolicited information presented",
+      "requesting references for all undocumented information",
+      "determining what information you may need and what information merits attention"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "71",
+    "type": "abcd",
+    "text": "What term is used to describe the degree to which information that is appropriate for its intended use?",
+    "options": [
+      "Expertise",
+      "Experience",
+      "Wisdom",
+      "Focused",
+      "Information quality"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "72",
+    "type": "abcd",
+    "text": "Which of the following describes a situation that uses bad information as the basis for a decision, resulting in making a bad decision?",
+    "options": [
+      "First in, first out",
+      "Last in, last out",
+      "Garbage in, garbage out",
+      "Bad choices",
+      "inefficiency"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "73",
+    "type": "abcd",
+    "text": "Which quality dimension includes dimensions of quality that are important regardless of the context or how the information is represented?",
+    "options": [
+      "Contextual",
+      "Representational",
+      "Accessible",
+      "Location",
+      "Intrinsic"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "74",
+    "type": "abcd",
+    "text": "Contextual dimensions of information quality include which of the following?",
+    "options": [
+      "Accurate, believable, objective, consistent",
+      "Form, location relevance, timely",
+      "Money, technology, people, weight",
+      "Relevant, timely, complete, current",
+      "Accurate, location, complete, consistent"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "75",
+    "type": "abcd",
+    "text": "In order to properly register for classes for next semester, the university makes available a course schedule that is updated in real time. This is most similar to the ___ dimension of information quality.",
+    "options": [
+      "objective",
+      "consistent",
+      "information",
+      "peer-reviewed",
+      "timely"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "76",
+    "type": "abcd",
+    "text": "A survey conducted in 2005 found that the State of Louisiana was the happiest State in the United States. The survey was completed before Hurricane Katrina destroyed most of New Orleans and the surrounding area. The information quality for this survey is probably not:",
+    "options": [
+      "Objective",
+      "Complete",
+      "Current",
+      "Relevant",
+      "Qualified"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "77",
+    "type": "abcd",
+    "text": "Wikipedia is a collaborative website that defines terms and provides information on many different subjects. It is not a peer reviewed site. Because of this Wikipedia probably lacks ___ information quality.",
+    "options": [
+      "current",
+      "relevant",
+      "understandable",
+      "accurate",
+      "contextual"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "78",
+    "type": "abcd",
+    "text": "Considering information quality costs, when purchasing which of the following would you most likely want to consider \"high quality\" information?",
+    "options": [
+      "Office supplies",
+      "Computer",
+      "Store front sign",
+      "New office building",
+      "Telephone"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "79",
+    "type": "abcd",
+    "text": "According to the evaluation framework for information quality within the text, information must be ___ and ___",
+    "options": [
+      "documented, referenced",
+      "useful, believable",
+      "valid, timely",
+      "focused, accepted",
+      "local, relevant"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "80",
+    "type": "abcd",
+    "text": "Your research for a paper on United States population growth leads you to an article on demographic trends in Africa. This information should not be considered to be ___ when identifying its usefulness.",
+    "options": [
+      "believable",
+      "relevant",
+      "fine",
+      "objective",
+      "none of the above"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "81",
+    "type": "abcd",
+    "text": "When information is at the degree that is applicable and useful for the task at hand, it is considered to be ___",
+    "options": [
+      "relevant",
+      "timely",
+      "objective",
+      "consistent",
+      "accurate"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "82",
+    "type": "abcd",
+    "text": "If you are seeking information related to rapidly evolving topics, such as information technology, you may need information that is very up-to-date. What aspect of usefulness would likely be required?",
+    "options": [
+      "Currency",
+      "Appropriate",
+      "Relevant",
+      "Consistent",
+      "Objective"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "83",
+    "type": "abcd",
+    "text": "What is the degree to which information is correct and free from error?",
+    "options": [
+      "Useful",
+      "Relevant",
+      "Believable",
+      "Appropriate",
+      "Current"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "84",
+    "type": "abcd",
+    "text": "What type of publication generally has credibility?",
+    "options": [
+      "Wikipedia",
+      "Supermarket tabloid",
+      "Peer-reviewed journals",
+      "Undated websites",
+      "Op-ed article"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "85",
+    "type": "abcd",
+    "text": "Which of the following is not an advantage to the amount of readily accessible information available online?",
+    "options": [
+      "It is less time consuming to find information",
+      "It is less difficult to find information",
+      "There is no quality control to the information online",
+      "Anyone can provide information online",
+      "There is easy access to information"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "86",
+    "type": "abcd",
+    "text": "Which of the following is not a problem caused by information overload?",
+    "options": [
+      "It reduces productivity.",
+      "It increases stress.",
+      "It leads to physical health problems.",
+      "It provides justification for decisions.",
+      "It complicates decisions."
+    ],
+    "correct": 3
+  },
+  {
+    "id": "87",
+    "type": "abcd",
+    "text": "Which information quality dimension refers to the concern for how information is provided to the user?",
+    "options": [
+      "Intrinsic",
+      "Representational",
+      "Contextual",
+      "Accessibility",
+      "Believable"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "88",
+    "type": "abcd",
+    "text": "Which of the following does not make up the intrinsic dimension of quality?",
+    "options": [
+      "Accurate",
+      "Complete",
+      "Believable",
+      "Objective",
+      "Consistent"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "89",
+    "type": "abcd",
+    "text": "Which of the following does not make up the contextual dimension of quality?",
+    "options": [
+      "Relevant",
+      "Timely",
+      "Complete",
+      "Current",
+      "Understandable"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "90",
+    "type": "abcd",
+    "text": "Yahoo! Finance provides stock quotes that are 15 minutes delayed. For which reason would this delay be unacceptable to a professional stock day-trader?",
+    "options": [
+      "Relevant",
+      "Timely",
+      "Current",
+      "Complete",
+      "Accurate"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "91",
+    "type": "abcd",
+    "text": "You are trying to make a decision about what new mobile phone to buy. In the process you find a website put together by Samsung (a mobile phone manufacturer). For which reason would you be hesitant to accept this information?",
+    "options": [
+      "Relevant",
+      "Accurate",
+      "Believable",
+      "Consistent",
+      "Objective"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "92",
+    "type": "abcd",
+    "text": "When evaluating information what question should you consider first?",
+    "options": [
+      "Is the information credible?",
+      "Is the information objective?",
+      "Is the information believable?",
+      "Is the information accurate?",
+      "Is the information useful?"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "93",
+    "type": "abcd",
+    "text": "As part of a work project, you are asked to research a new product. In the process you may find a report by a high school student about the product of interest. Ultimately, you decide not to utilize this information because it is not useful. Which of the following reasons led you to make this decision?",
+    "options": [
+      "The information was not relevant.",
+      "The information was not current.",
+      "The information was not supported.",
+      "The information was not credible.",
+      "The information was not appropriate."
+    ],
+    "correct": 4
+  },
+  {
+    "id": "94",
+    "type": "abcd",
+    "text": "Assessing the comprehensiveness of information requires assessing the ___ and the ___ of the information.",
+    "options": [
+      "weight and breadth",
+      "breadth and depth",
+      "height and width",
+      "length and depth",
+      "breadth and width"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "95",
+    "type": "abcd",
+    "text": "Today organizations need a(n) ___ which is specifically meant to provide them with competitive advantages.",
+    "options": [
+      "management information systems",
+      "competitive strategy",
+      "competitive planning",
+      "strategic planning process",
+      "strategic information system"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "96",
+    "type": "abcd",
+    "text": "The strategic planning process is ___ which requires managers to revisit earlier steps.",
+    "options": [
+      "iterative",
+      "redundant",
+      "cooperative",
+      "seamless",
+      "retroactive"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "97",
+    "type": "abcd",
+    "text": "Which step is the first step of the strategic planning process?",
+    "options": [
+      "Information systems assessment",
+      "Information systems vision",
+      "Information systems architecture",
+      "Strategic business planning",
+      "Strategic initiatives identification"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "98",
+    "type": "abcd",
+    "text": "The first step of the strategic planning process, which clearly identifies what the mission of the organization is, is often referred to as what?",
+    "options": [
+      "\"Know Where You Start\"",
+      "\"Know Where They Want To Go\"",
+      "\"Just Do It\"",
+      "\"Know How You Are Going To Get There\"",
+      "\"Know Who You Are\""
+    ],
+    "correct": 4
+  },
+  {
+    "id": "99",
+    "type": "abcd",
+    "text": "What are the outcomes of strategic business planning sessions?",
+    "options": [
+      "Vision, goals, strategy",
+      "Mission, strategy, software",
+      "Market position, segmentation, competition",
+      "Plan, expectations, goals",
+      "Focus, concentration, road-map"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "100",
+    "type": "abcd",
+    "text": "Which of the following is NOT among the top management concerns presented in the chapter?",
+    "options": [
+      "Business productivity",
+      "IT personnel",
+      "Innovation",
+      "Security and privacy",
+      "Revenue-generating"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "101",
+    "type": "abcd",
+    "text": "Once managers know the main strategic goals of the organization, they need to identify the current state of information systems resources in the organization. This step is sometimes referred to as:",
+    "options": [
+      "\"Know Who You Are\"",
+      "\"Know Where They Want To Go\"",
+      "\"Just Do It\"",
+      "\"Know How You Are Going To Get There\"",
+      "\"Know Where You Start\""
+    ],
+    "correct": 4
+  },
+  {
+    "id": "102",
+    "type": "abcd",
+    "text": "If an organization has been tracking data about customers, but never used that data, what phase of business planning should this be identified in?",
+    "options": [
+      "Information systems vision",
+      "Information systems architecture",
+      "Information systems assessment",
+      "Information systems planning",
+      "Strategic initiative identification"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "103",
+    "type": "abcd",
+    "text": "The ___ should be a broad statement of how the organization should use and manage its information systems for strategic purposes.",
+    "options": [
+      "information systems architecture",
+      "information systems assessment",
+      "information systems vision",
+      "information systems planning",
+      "strategic initiative identification"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "104",
+    "type": "abcd",
+    "text": "What term specifies how information systems resources should be used and how they should work together?",
+    "options": [
+      "Information systems assessment",
+      "Information systems architecture",
+      "Information systems planning",
+      "Network",
+      "Hardware"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "105",
+    "type": "abcd",
+    "text": "What is the ultimate goal of the information systems strategic planning process?",
+    "options": [
+      "Identify strategic information systems",
+      "Identify organizational breakdowns",
+      "Identify administrative technologies",
+      "Identify payroll systems",
+      "Identify e-commerce alternatives"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "106",
+    "type": "abcd",
+    "text": "As you learn how to use the frameworks to identify initiatives, keep in mind that the initiatives identified need to be aligned with ___",
+    "options": [
+      "improved communication",
+      "important decision making",
+      "departmental goals",
+      "systems management",
+      "information systems vision"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "107",
+    "type": "abcd",
+    "text": "Another way to consider aligning strategic information systems with the information systems vision is to say that ___",
+    "options": [
+      "technology strategy should drive business decisions",
+      "SWOT analysis must drive technology decisions",
+      "business strategy should always drive decisions about technology",
+      "decisions about technology and business strategies are not related",
+      "None of the above"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "108",
+    "type": "abcd",
+    "text": "What does SWOT stand for?",
+    "options": [
+      "Software, wisdom, openness, technology",
+      "Strengths, weakness, opportunities, threats",
+      "Strengths, wikis, opportunities, technology",
+      "Systems, weakness, open source, threats",
+      "Strategy, wisdom, opportunities, technology"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "109",
+    "type": "abcd",
+    "text": "Your business has many competitors and therefore many alternatives exist within your industry. According to Porter's Five Competitive Forces Model what competitive force is illustrated by this example?",
+    "options": [
+      "Bargaining powers of suppliers",
+      "Potential threats of new entrants",
+      "Bargaining power of buyers",
+      "Potential threat of substitutes",
+      "Industry competitive rivalry"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "110",
+    "type": "abcd",
+    "text": "As the owner of the neighborhood video game store, you operate as both a buyer and a supplier of new and used video games. With respect to Porter's Five Competitor Forces Model, which statement would be most favorable for your store?",
+    "options": [
+      "You would like buyer power to be low and your supplier power to be high.",
+      "You would like buyer power to be high and your supplier power to be high.",
+      "You would like buyer power to be high and your supplier power to be low.",
+      "You would like buyer power to be low and your supplier power to be low.",
+      "None of the above"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "111",
+    "type": "abcd",
+    "text": "Because of regulations and laws within the banking industry, what is most likely the potential threat of new entries for that industry?",
+    "options": [
+      "Low",
+      "High",
+      "Medium",
+      "Rare",
+      "Impossible to calculate"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "112",
+    "type": "abcd",
+    "text": "What framework helps managers to identify all of the activities that the organization must perform to conduct its business?",
+    "options": [
+      "Porter's Five Competitive Forces Model",
+      "Positioning for speed",
+      "Porter's Value Chain",
+      "SWOT Analysis",
+      "Positioning for Surprise"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "113",
+    "type": "abcd",
+    "text": "Porter identified two major ways to create competitive advantages in the value chain. They are:",
+    "options": [
+      "Increase revenue, lower cost",
+      "Lower the costs of an activity, add value to the final product",
+      "Standardize procedures, purchase in bulk",
+      "Train employees, reduce turnover",
+      "Offer unique products, heavy marketing"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "114",
+    "type": "abcd",
+    "text": "Ranking initiatives, or eliminating them, can be accomplished using the following tools:",
+    "options": [
+      "Porter's Value Chain, Porter's Five Forces Model",
+      "Information Systems Planning, Information Systems Assessment",
+      "Positioning for surprise, Strategic Planning",
+      "Critical Success Factors, Priority Matrix",
+      "SWOT Analysis, Value Chain Analysis"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "115",
+    "type": "abcd",
+    "text": "Some organizations establish a few important considerations that must be achieved for the organization to survive and be successful (achieve its mission). What is this known as?",
+    "options": [
+      "SWOT Analysis",
+      "Critical Success Factors",
+      "Information Systems Planning",
+      "Positioning for speed",
+      "Priority Matrix"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "116",
+    "type": "abcd",
+    "text": "What is maximizing customer satisfaction by adding value strategically?",
+    "options": [
+      "Positioning for speed",
+      "Critical Success Factors",
+      "Superior stakeholder satisfaction",
+      "Positioning for surprise",
+      "Simultaneous strategic thrusts"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "117",
+    "type": "abcd",
+    "text": "Some individuals question how sustainable any competitive advantage a firm obtains through its initiatives is. What is the term used to describe this?",
+    "options": [
+      "Hyper-competition",
+      "Disruption",
+      "Sustainability",
+      "Strategic soothsaying",
+      "Signaling strategic intent"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "118",
+    "type": "abcd",
+    "text": "A new Gelato business has opened next to campus, and has a Facebook and Twitter page that it monitors for customer requests, suggestions, and trends for new flavors and/or services. What strategy of the 7S framework is being implemented here?",
+    "options": [
+      "Positioning for speed",
+      "Positioning for surprise",
+      "Signaling strategic intent",
+      "Strategic soothsaying",
+      "Superior stakeholder satisfaction"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "119",
+    "type": "abcd",
+    "text": "Because of traffic congestion near campus, a local taxi company has purchased rickshaws to transport students around the area. This is the first company to do this at your campus. What strategy of the 7S framework is being implemented here?",
+    "options": [
+      "Positioning for speed",
+      "Simultaneous and sequential strategic thrusts",
+      "Shifting the rules of competition",
+      "Signaling strategic intent",
+      "Superior stakeholder satisfaction"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "120",
+    "type": "abcd",
+    "text": "Microsoft decided to announce the Surface Tablet prior to releasing it. In doing so, they announced features that did not exist on other Tablet devices. What strategy of the 7S framework is being implemented here?",
+    "options": [
+      "Positioning for speed",
+      "Simultaneous and sequential strategic thrusts",
+      "Shifting the rules of competition",
+      "Superior stakeholder satisfaction",
+      "Signaling strategic intent"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "121",
+    "type": "abcd",
+    "text": "In a SWOT analysis, ___ asks what activities or factors could help the organization get new advantages over others in their industry.",
+    "options": [
+      "strengths",
+      "opportunities",
+      "weaknesses",
+      "threats",
+      "superiority"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "122",
+    "type": "abcd",
+    "text": "In a SWOT analysis, ___ asks what gives the organization advantages over others in their industry.",
+    "options": [
+      "weaknesses",
+      "strengths",
+      "opportunities",
+      "threats",
+      "superiority"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "123",
+    "type": "abcd",
+    "text": "Which of the following is not a quadrant in the Priority Matrix?",
+    "options": [
+      "Evaluate",
+      "Imperatives",
+      "Stay Away",
+      "Wins",
+      "Dogs"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "124",
+    "type": "abcd",
+    "text": "In a SWOT analysis, ___ asks what activities or factors could create disadvantages or troubles for the organization relative to others in their industry.",
+    "options": [
+      "strengths",
+      "weaknesses",
+      "opportunities",
+      "threats",
+      "superiority"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "125",
+    "type": "abcd",
+    "text": "Information based businesses, such as Google and consulting firms, would use what framework that looks at activities that turn raw data into useful information?",
+    "options": [
+      "Virtual Value Chain",
+      "Porter's Value Chain Analysis",
+      "Porter's Five Competitive Forces Model",
+      "Priority Matrix",
+      "Critical Success Factors"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "126",
+    "type": "abcd",
+    "text": "Which step in the information systems strategic planning process results in a picture of the current state of information systems resources in the organization?",
+    "options": [
+      "Strategic business planning",
+      "Information systems vision",
+      "Information systems architecture",
+      "Strategic information systems initiatives",
+      "Information systems assessment"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "127",
+    "type": "abcd",
+    "text": "Which of the following is not part of the information systems resources?",
+    "options": [
+      "Technology",
+      "Hardware",
+      "Databases",
+      "Competitors",
+      "Human resources"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "128",
+    "type": "abcd",
+    "text": "One strategy a company might employ to gain a competitive advantage is to utilize software in such a way so that their product is so different from the competitor's that they have no real competition. Which of Porter's Five Competitive Forces does this represent?",
+    "options": [
+      "Industry competitive rivalry",
+      "Bargaining powers of suppliers",
+      "Potential threat of substitutes",
+      "Potential threats of new entrants",
+      "Bargaining power of buyers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "129",
+    "type": "abcd",
+    "text": "In a relational database, a unique identifier is known as a:",
+    "options": [
+      "foreign key",
+      "DBMS",
+      "data",
+      "primary key",
+      "composite key"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "130",
+    "type": "abcd",
+    "text": "In a relational database, a field that references a unique identifier in a related table is known as:",
+    "options": [
+      "primary key",
+      "foreign key",
+      "field",
+      "record",
+      "composite primary key"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "131",
+    "type": "abcd",
+    "text": "A ___ or column in a table represents some characteristic of the thing contained within a table.",
+    "options": [
+      "record",
+      "row",
+      "link",
+      "field",
+      "tuple"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "132",
+    "type": "abcd",
+    "text": "Which of the following is not a disadvantage of using a spreadsheet over a database?",
+    "options": [
+      "Ease of use",
+      "Unnecessary data duplication",
+      "Difficulty in data retrieval and search",
+      "Poor data integrity",
+      "Inconsistent data"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "133",
+    "type": "abcd",
+    "text": "How does a DBMS (Database Management System) typically manage a database?",
+    "options": [
+      "By storing different types of information including text, numbers, documents, images and videos.",
+      "By evaluating business intelligence for managers.",
+      "By providing the means for creating, maintaining and using databases.",
+      "By manipulating data such as reducing inventory when a product is ordered.",
+      "By hiring a DBA to oversee the data in the system."
+    ],
+    "correct": 2
+  },
+  {
+    "id": "134",
+    "type": "abcd",
+    "text": "Stephanie has put together a list of guests as well as the gifts each guest brought to both her wedding shower and wedding. What is the best method for her to store this data?",
+    "options": [
+      "Spreadsheet",
+      "Database",
+      "Filing cabinet",
+      "Document",
+      "PowerPoint"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "135",
+    "type": "abcd",
+    "text": "For large and complex amounts of information, storing the information is best achieved by using what?",
+    "options": [
+      "A spreadsheet",
+      "A file",
+      "A document",
+      "A smartphone app",
+      "A database"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "136",
+    "type": "abcd",
+    "text": "For the purpose of displaying and analyzing information, ___ is often the most effective solution.",
+    "options": [
+      "spreadsheet",
+      "database",
+      "table",
+      "PowerPoint presentation",
+      "piece of paper"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "137",
+    "type": "abcd",
+    "text": "When working on a small database for your office what would the easiest DBMS choice be?",
+    "options": [
+      "Microsoft Access",
+      "Oracle",
+      "MySQL",
+      "Microsoft SQL Server",
+      "Tableau"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "138",
+    "type": "abcd",
+    "text": "What is a disadvantage of unnecessary redundancy?",
+    "options": [
+      "None, all data must be unique.",
+      "Redundancy is only permitted within outdated database versions.",
+      "Inability to delete records.",
+      "Redundancy can lead to inconsistencies.",
+      "Inability to find records."
+    ],
+    "correct": 3
+  },
+  {
+    "id": "139",
+    "type": "abcd",
+    "text": "Netflix has countless copies of the newest movies released, as well as countless members that are willing to rent the newest movie. What type of relationship would this example mostly likely be?",
+    "options": [
+      "One to one",
+      "One to many",
+      "One to two",
+      "Recursive",
+      "Many to many"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "140",
+    "type": "abcd",
+    "text": "The town of Mamou has two judges that hear all of the traffic violations from the previous week. Each judge can only preside over one violation at any given time. The database that has been developed has a JUDGE table and a VIOLATION table. What type of relationship exists between these tables?",
+    "options": [
+      "One to one",
+      "One to many",
+      "One to two",
+      "Many to many",
+      "Recursive"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "141",
+    "type": "abcd",
+    "text": "Why is the entity relationship diagram (ERD) or database schema necessary, even if you never design or build a database?",
+    "options": [
+      "To understand the structure of the database",
+      "To identify tables",
+      "To understand rows",
+      "To define fields",
+      "To communicate data fields to end users"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "142",
+    "type": "abcd",
+    "text": "You have finally decided to open your widget store in your hometown and now have to choose a location for your new business. Which of the following online databases would be the most effective source of information?",
+    "options": [
+      "United States Census Bureau",
+      "Monster.com",
+      "Itunes.com",
+      "Compustat",
+      "Federal Reserve Economic Data"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "143",
+    "type": "abcd",
+    "text": "If a table contains the primary keys from two separate but related tables, what would these keys be called?",
+    "options": [
+      "Intersecting keys",
+      "Foreign keys",
+      "Composite primary keys",
+      "Merged keys",
+      "Borrowed primary keys"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "144",
+    "type": "abcd",
+    "text": "You are entering your last year of college and are interested in finding information about which particular industry to enter upon graduation. Which of the following online databases would be the most effective source of information?",
+    "options": [
+      "United States Census Bureau",
+      "United States Bureau of Labor Statistics",
+      "Itunes.com",
+      "Compustat",
+      "Federal Reserve Economic Data"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "145",
+    "type": "abcd",
+    "text": "You are entering your last year of college and are interested in finding information the companies you have interviews lined up with. Which of the following online databases would be the most effective source of information?",
+    "options": [
+      "United States Census Bureau",
+      "United States Bureau of Labor Statistics",
+      "Compustat",
+      "The Business and Company Resource Center",
+      "Federal Reserve Economic Data"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "146",
+    "type": "abcd",
+    "text": "In a new position you were hired into upon graduation, you are asked to gather historic financial information about competitive firms to be used in forecasting future performance. Which of the following online databases would be the most effective source of information?",
+    "options": [
+      "United States Census Bureau",
+      "United States Bureau of Labor Statistics",
+      "Compustat",
+      "Itunes.com",
+      "Federal Reserve Economic Data"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "147",
+    "type": "abcd",
+    "text": "___ handle the processing of data in a multi-tiered architecture.",
+    "options": [
+      "Databases",
+      "The DBMS",
+      "Managers",
+      "Applications",
+      "End-users"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "148",
+    "type": "abcd",
+    "text": "What are databases good at, as compared to spreadsheets?",
+    "options": [
+      "Finding information",
+      "Storing and organizing information",
+      "Analyzing and displaying information",
+      "Make sense of the information",
+      "Sharing information with others"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "149",
+    "type": "abcd",
+    "text": "A table in a database contains information about Employees. The portion of the table that would contain the Employee First Name for all Employees would be known as what?",
+    "options": [
+      "Record",
+      "Row",
+      "Link",
+      "Field",
+      "Tuple"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "150",
+    "type": "abcd",
+    "text": "A table in a database contains information about Employees. The portion of the table that would all of the information about one Employee would be known as what?",
+    "options": [
+      "Field",
+      "Column",
+      "Database",
+      "Tuple",
+      "Record"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "151",
+    "type": "abcd",
+    "text": "A table in a database contains information about Employees. The DeptNum repeats itself multiple times in this table but links each employee to another table that contains the information about that particular department. What is DeptNum known as?",
+    "options": [
+      "Primary key",
+      "DBMS",
+      "Relationship",
+      "Foreign key",
+      "Composite primary key"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "152",
+    "type": "abcd",
+    "text": "In a relational database, the link between two tables by a primary key and a foreign key is known as what?",
+    "options": [
+      "A partnership",
+      "A connection",
+      "A relationship",
+      "A reference",
+      "A composite primary key"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "153",
+    "type": "abcd",
+    "text": "In a relational database, a primary key is sometimes made up of multiple fields. What is this known as?",
+    "options": [
+      "Primary key",
+      "Field",
+      "Record",
+      "Composite primary key",
+      "Foreign key"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "154",
+    "type": "abcd",
+    "text": "when a many-to-many relationship is found in a relational database it is necessary to create a new table to link these together to eliminate the many-to-many relationship. What is the newly created table called?",
+    "options": [
+      "A joining table",
+      "A many-to-many table",
+      "A dummy table",
+      "A composite table",
+      "An intersection table"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "155",
+    "type": "abcd",
+    "text": "Database tables are made up of what?",
+    "options": [
+      "Headers and footers",
+      "Relationships and identifiers",
+      "Primary keys and foreign keys",
+      "Attributes and characteristics",
+      "Records and fields"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "156",
+    "type": "abcd",
+    "text": "Which of the following is a database organization method commonly used for Big Data applications?",
+    "options": [
+      "Directed application network storage model",
+      "Network-directed storage model",
+      "Highly-structured storage model",
+      "Network-attached storage model",
+      "Temporary-network storage model"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "157",
+    "type": "abcd",
+    "text": "The E/T/L process refers to the:",
+    "options": [
+      "Extract, transmit, load process",
+      "Extract, transform, load process",
+      "Examine, transact, locate process",
+      "Examine, transmit, locally process",
+      "Extra transaction efficiency process"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "158",
+    "type": "abcd",
+    "text": "Which of the following is used to extract data stored in unstructured databases?",
+    "options": [
+      "FreeSQL",
+      "UnstructuredSQL",
+      "NoSQL",
+      "BigdataSQL",
+      "NetworkSQL"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "159",
+    "type": "abcd",
+    "text": "Which of the following refers to an approach to storing huge volumes of data in its original format by giving each data element a unique identifier and tagging it with descriptors that tell users what the data is about?",
+    "options": [
+      "Data Oceans",
+      "Data Lakes",
+      "Big Data",
+      "Network-attached storage",
+      "Direct-attached storage"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "160",
+    "type": "abcd",
+    "text": "What term describes a simple choice among alternatives?",
+    "options": [
+      "Alternative",
+      "Criteria",
+      "Goal",
+      "Report",
+      "Decision"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "161",
+    "type": "abcd",
+    "text": "The more ___ a decision, the more ___ one must be in order to make an effective decision.",
+    "options": [
+      "simple, informed",
+      "complex, comfortable",
+      "complex, skilled",
+      "difficult, reasonable",
+      "transparent, omniscient"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "162",
+    "type": "abcd",
+    "text": "___ or untimely information can have detrimental impacts on decision making.",
+    "options": [
+      "Alternatives, information",
+      "Problems, variety",
+      "Biased, poor",
+      "Insufficient, inaccurate",
+      "Negative, positive"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "163",
+    "type": "abcd",
+    "text": "What type of decision is routine and repetitive and often has well-defined procedures for dealing with them?",
+    "options": [
+      "Unstructured",
+      "Semi-structured",
+      "Unusual",
+      "Control",
+      "Structured"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "164",
+    "type": "abcd",
+    "text": "What type of decisions are novel and do not have agreed upon procedures for making the decisions?",
+    "options": [
+      "Structured",
+      "Unstructured",
+      "Semi-structured",
+      "Dependent",
+      "Independent"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "165",
+    "type": "abcd",
+    "text": "What type of control makes sure that the tasks of the organization are being conducted efficiently and effectively?",
+    "options": [
+      "Complete",
+      "Management",
+      "Planning",
+      "Marketing",
+      "Operational"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "166",
+    "type": "abcd",
+    "text": "Semi-structured decisions can be supported through systems that allow ___ information retrieval.",
+    "options": [
+      "rigid",
+      "controlled",
+      "strategic",
+      "unstructured",
+      "flexible"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "167",
+    "type": "abcd",
+    "text": "Strategic planning often involves ___ decisions because it is very difficult to anticipate the information needs of managers involved in strategic planning.",
+    "options": [
+      "structured",
+      "flexible",
+      "controlled",
+      "unstructured",
+      "strategic"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "168",
+    "type": "abcd",
+    "text": "As the amount of structure in a decision ___, the need for flexibility ___",
+    "options": [
+      "increases, decreases",
+      "decreases, decreases",
+      "increases, increases",
+      "decreases, increases",
+      "none of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "169",
+    "type": "abcd",
+    "text": "What involves sensing conditions and predicting what conditions will require actions?",
+    "options": [
+      "Design",
+      "Choice",
+      "Implementation",
+      "Intelligence",
+      "Wisdomv"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "170",
+    "type": "abcd",
+    "text": "What is the second phase of Simon's Information Systems and Decision model which requires developing alternative approaches to bringing about the required change?",
+    "options": [
+      "Intelligence",
+      "Design",
+      "Choice",
+      "Implementation",
+      "Knowledge"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "171",
+    "type": "abcd",
+    "text": "What do you call conditions that any acceptable solution must provide?",
+    "options": [
+      "Goals",
+      "Alternatives",
+      "Desires",
+      "Wants",
+      "Requirements"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "172",
+    "type": "abcd",
+    "text": "Stephanie is looking to replace her coffee maker that only makes four pots of coffee. She wants a coffee maker that produces more, but has very little space in her kitchen. Which solution describes a requirement (must have) when Stephanie purchases her coffee maker?",
+    "options": [
+      "Type of filter the coffee maker uses",
+      "Size of the coffee maker",
+      "Speed of the coffee maker",
+      "Price of the coffee maker",
+      "Manufacturer of the coffee maker"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "173",
+    "type": "abcd",
+    "text": "___ are used to determine how well each alternative meets a particular goal or requirement.",
+    "options": [
+      "Analysis",
+      "Comparison",
+      "Technique",
+      "Criteria",
+      "Tool"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "174",
+    "type": "abcd",
+    "text": "When considering decision-making techniques/tools, which tool requires you to evaluate each alternative against all other alternatives?",
+    "options": [
+      "Pros/cons analysis",
+      "Paired comparison",
+      "Deep research",
+      "Decision Criteria",
+      "Requirements"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "175",
+    "type": "abcd",
+    "text": "The ___ uses a grid that lists all of the alternatives in the first column, and all of the criteria in the first row.",
+    "options": [
+      "paired comparison",
+      "pros/cons analysis",
+      "decision matrix",
+      "sophisticated paired comparison",
+      "educated guess"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "176",
+    "type": "abcd",
+    "text": "Which technique is widely used in business for choosing among projects or products?",
+    "options": [
+      "decision matrix",
+      "Paired comparisons",
+      "Pros/cons analysis",
+      "Sophisticated paired comparisons",
+      "Educated guess"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "177",
+    "type": "abcd",
+    "text": "Information retrieval tools include database management systems, reporting tools, and ___ tools.",
+    "options": [
+      "decision",
+      "decision matrix",
+      "document management",
+      "requirement",
+      "criteria"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "178",
+    "type": "abcd",
+    "text": "As a manager at your University Bookstore, you often run weekly inventory reports that give you lists of inventory on hand as well as inventory sold over the past week. The reports are run from data stored within the database management system (DBMS) of the Bookstore. What type of information retrieval tool are you using when running the report?",
+    "options": [
+      "Document management tools",
+      "Decision Support System",
+      "Reporting tools",
+      "Decision Matrix",
+      "Pro/cons analysis"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "179",
+    "type": "abcd",
+    "text": "Your national office of your student organization has established a Portal for you to track news, memos, and download forms. What kind of system does this most closely describe?",
+    "options": [
+      "Decision support system",
+      "DBMS",
+      "Document management tools",
+      "Reporting tools",
+      "Paired comparison"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "180",
+    "type": "abcd",
+    "text": "Valerie has decided to purchase her first home. Before she begins looking at houses, she has chosen to review her budget, and has decided on a very specific number that she is comfortable with for her monthly mortgage payment. What kind of analysis has Valerie done?",
+    "options": [
+      "Goal seeking analysis",
+      "What-if analysis",
+      "Paired comparison",
+      "Pros/cons",
+      "Decision Matrix"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "181",
+    "type": "abcd",
+    "text": "The Institutional Research department at your university gathers data on nearly everything on campus. At first the department used spreadsheets to maintain the data, but more sophisticated statistical methods are required for the data. What type of tool does the Institutional Research department likely need?",
+    "options": [
+      "Reporting tools",
+      "What-if analysis",
+      "Dedicated statistical software",
+      "Data visualization software",
+      "DBMS"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "182",
+    "type": "abcd",
+    "text": "After reviewing table after table of data for your marketing research project, you can no longer make much sense of most of the information. What type of tool would be able to help you uncover trends in the data?",
+    "options": [
+      "Dedicated statistical software",
+      "DBMS",
+      "Document management software",
+      "Reporting tools",
+      "Data visualization software"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "183",
+    "type": "abcd",
+    "text": "What type of control involves ensuring the efficient, effective use of resources in achieving the objectives laid out in strategic planning?",
+    "options": [
+      "Complete",
+      "Planning",
+      "Managerial",
+      "Operational",
+      "Marketing"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "184",
+    "type": "abcd",
+    "text": "Transaction Processing Systems (TPS) can make decisions using predetermined rules and processes. This is an example of a(n) ___ decision of ___ control.",
+    "options": [
+      "unstructured, operational",
+      "semi-structured, managerial",
+      "structured, operational",
+      "unstructured, managerial",
+      "structured, strategic"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "185",
+    "type": "abcd",
+    "text": "What technique is recommended to help get to the core of the problem a company is facing?",
+    "options": [
+      "5-Whys",
+      "SWOT",
+      "Decision Matrix",
+      "Paired comparisons",
+      "Pros/cons analysis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "186",
+    "type": "abcd",
+    "text": "What is the primary benefit of having well-defined requirements?",
+    "options": [
+      "They help you brainstorm a number of alternatives in the decision making process.",
+      "They help you communicate to your decision making team the issues that should be considered.",
+      "They setup a measurable goal to check against at each milestone of the decision making process.",
+      "They reduce ambiguity in the decision making process.",
+      "They help you eliminate infeasible alternatives early in the decision making process."
+    ],
+    "correct": 4
+  },
+  {
+    "id": "187",
+    "type": "abcd",
+    "text": "In the decision making process ___ can be thought of as \"must haves,\" and ___ can be thought of as \"like to haves.\"",
+    "options": [
+      "goals, requirements",
+      "needs, wants",
+      "wants, needs",
+      "requirements, goals",
+      "needs, goals"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "188",
+    "type": "abcd",
+    "text": "As part of the process of identifying alternatives, a company may utilize a structured method for reaching consensus within a group while encouraging input from all group members. Which of the following is an example of such a method?",
+    "options": [
+      "Brainstorming",
+      "Nominal group technique",
+      "Collaborative consensus building",
+      "Group-wide alternative process",
+      "Alternative identification strategy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "189",
+    "type": "abcd",
+    "text": "A ___ helps users locate and retrieve information stored in documents, such as memos and policy documents.",
+    "options": [
+      "document management system",
+      "spreadsheet",
+      "goal seeking analysis",
+      "\"what if\" analysis",
+      "reporting tool"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "190",
+    "type": "abcd",
+    "text": "Which of the following is not a dedicated statistical software tool?",
+    "options": [
+      "Spreadsheet",
+      "SPSS",
+      "Stata",
+      "SAS",
+      "Smart PLS"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "191",
+    "type": "abcd",
+    "text": "A ___ is an intelligent device that controls the flow or transmissions in and out of a network.",
+    "options": [
+      "bridge",
+      "switch",
+      "hub",
+      "router",
+      "gateway"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "192",
+    "type": "abcd",
+    "text": "What device forwards transmissions only to ports that are involved in the communications, based on the device's address?",
+    "options": [
+      "bridge",
+      "switch",
+      "hub",
+      "router",
+      "NIC"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "193",
+    "type": "abcd",
+    "text": "A ___ provides a physical address to a device because it has a unique ID written on a chip that is mounted in the card.",
+    "options": [
+      "video card",
+      "network interface card",
+      "sound card",
+      "physical cable",
+      "repeater"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "194",
+    "type": "abcd",
+    "text": "Your PC at your office is connected over wired communications. Your PC has a network cable that is plugged into your ___ so that your PC can be part of the network.",
+    "options": [
+      "network interface card",
+      "repeater",
+      "video card",
+      "hub",
+      "switch"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "195",
+    "type": "abcd",
+    "text": "What type of device would you use to retransmit a signal that it receives, regenerating it to increase its strength?",
+    "options": [
+      "repeater",
+      "switch",
+      "hub",
+      "bridge",
+      "gateway"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "196",
+    "type": "abcd",
+    "text": "The fastest transmission speeds on cables for a wired network are ___, while ___ are the slowest.",
+    "options": [
+      "fiber, copper",
+      "coaxial, fiber",
+      "copper, coaxial",
+      "copper, fiber",
+      "fiber, coaxial"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "197",
+    "type": "abcd",
+    "text": "When using your cell phone, what type of transmission are you using?",
+    "options": [
+      "infrared",
+      "Bluetooth",
+      "radio",
+      "microwave",
+      "cable"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "198",
+    "type": "abcd",
+    "text": "One way to classify networks is by baseband or broadband. This is determined by the ___ and bandwidth of the network.",
+    "options": [
+      "speed, width",
+      "frequency, length",
+      "width, length",
+      "speed, frequency",
+      "width, speed"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "199",
+    "type": "abcd",
+    "text": "Many cities across the Unites States are considering fiber networks that would connect commercial and residential areas to a single network. This would be what kind of network?",
+    "options": [
+      "LAN",
+      "PAN",
+      "WLAN",
+      "CAN",
+      "WAN"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "200",
+    "type": "abcd",
+    "text": "In February of 2011 the Internet Assigned Number Authority (IANA) assigned the last block of IPv4 addresses. What is the new address standard?",
+    "options": [
+      "IPv6",
+      "IPv5",
+      "MAC address",
+      "DARPA",
+      "virtual address"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "201",
+    "type": "abcd",
+    "text": "What organization started the project that came to be known as the Internet?",
+    "options": [
+      "CIA",
+      "White House",
+      "Defense Advanced Research Projects Agency (DARPA)",
+      "Harvard Business School",
+      "Congress"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "202",
+    "type": "abcd",
+    "text": "What is one of the core characteristics of the Internet that has contributed to its rapid growth?",
+    "options": [
+      "addressing",
+      "Internet Protocol",
+      "IPv4",
+      "fiber optics",
+      "interoperability"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "203",
+    "type": "abcd",
+    "text": "When you click on a ___ on your university's homepage, your browser sends a request to the Web server that houses the requested page.",
+    "options": [
+      "HTTP",
+      "desktop",
+      "server",
+      "protocol",
+      "hyperlink"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "204",
+    "type": "abcd",
+    "text": "You have been included on an IT task force for your university. The committee's first priority is wireless access on your campus. The task force chair keeps discussing increasing enrollment numbers. What principle of architecture is the chair most likely alluding to?",
+    "options": [
+      "scalability",
+      "ease of implementation",
+      "flexibility",
+      "control",
+      "security"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "205",
+    "type": "abcd",
+    "text": "___ are processes that request services from servers.",
+    "options": [
+      "clients",
+      "servers",
+      "middleware",
+      "Software as a Service",
+      "computers"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "206",
+    "type": "abcd",
+    "text": "___ provide services to clients by responding to their requests.",
+    "options": [
+      "clients",
+      "middleware",
+      "servers",
+      "Software as a Service",
+      "Computers"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "207",
+    "type": "abcd",
+    "text": "What type of architecture can be used in different systems with different technology platforms?",
+    "options": [
+      "peer-to-peer",
+      "Software as a Service (SaaS)",
+      "Intranet",
+      "Service Oriented Architecture",
+      "VPN"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "208",
+    "type": "abcd",
+    "text": "Cloud computing allows organizations to rent computing resources from providers instead of having their own locally managed ___ and ___",
+    "options": [
+      "hardware, human resources",
+      "network, software",
+      "hardware, software",
+      "Web 2.0, Web 3.0",
+      "websites, servers"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "209",
+    "type": "abcd",
+    "text": "Which of the following is basically the acquisition of software via a subscription model?",
+    "options": [
+      "BPaaS",
+      "PaaS",
+      "SaaS",
+      "IaaS",
+      "Virtualization"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "210",
+    "type": "abcd",
+    "text": "Which of the following allows companies to pass the operation of their computer systems to another company?",
+    "options": [
+      "BPaaS",
+      "SaaS",
+      "PaaS",
+      "Virtualization",
+      "IaaS"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "211",
+    "type": "abcd",
+    "text": "Which of the provides a cloud-based platform for running websites and databases and executing programming languages?",
+    "options": [
+      "BPaaS",
+      "SaaS",
+      "IaaS",
+      "PaaS",
+      "Virtualization"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "212",
+    "type": "abcd",
+    "text": "What allows one physical device such as a server or computer to operate as if it was several machines?",
+    "options": [
+      "virtualization",
+      "Software as a Service",
+      "Service Oriented Architecture",
+      "Web 2.0",
+      "Web 3.0"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "213",
+    "type": "abcd",
+    "text": "What is the main difference between the initial set of web applications and Web 2.0?",
+    "options": [
+      "speed",
+      "bandwidth requirements",
+      "software requirements",
+      "technology",
+      "interactivity"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "214",
+    "type": "abcd",
+    "text": "Innovators are working on Web 3.0. What type of new technology is expected from Web 3.0?",
+    "options": [
+      "virtualization",
+      "instant gratification",
+      "signatures",
+      "semantics",
+      "procedures"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "215",
+    "type": "abcd",
+    "text": "A ___ is a form of repeater that has multiple ports to connect many devices together.",
+    "options": [
+      "hub",
+      "bridge",
+      "switch",
+      "router",
+      "gateway"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "216",
+    "type": "abcd",
+    "text": "Which of the following is not a Web 2.0 technology?",
+    "options": [
+      "e-mail",
+      "wiki",
+      "Web conferencing",
+      "social networking",
+      "blogs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "217",
+    "type": "abcd",
+    "text": "___ refers to mass collaboration of information to solve a problem.",
+    "options": [
+      "crowdsourcing",
+      "social networking",
+      "collaborative content",
+      "Web 3.0",
+      "Really Simple Syndication"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "218",
+    "type": "abcd",
+    "text": "What Web 2.0 technology refers to users combining data or applications from several sources to create new ways to view data or create new aggregated results?",
+    "options": [
+      "mashups",
+      "collaborative content",
+      "BYOD",
+      "Really Simple Syndication",
+      "Blogs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "219",
+    "type": "abcd",
+    "text": "What Web 2.0 technology allows several individuals to contribute to and share stored data and documents and includes controls to avoid two users from changing a document simultaneously?",
+    "options": [
+      "mashups",
+      "BYOD",
+      "Really Simple Syndication",
+      "Web conferencing",
+      "collaborative content"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "220",
+    "type": "abcd",
+    "text": "Information security is not just about technology, but also about management and ___",
+    "options": [
+      "hardware",
+      "people",
+      "software",
+      "networks",
+      "policies"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "221",
+    "type": "abcd",
+    "text": "In order for you to enter the server room at your office you must have a key to the room, and then you must have a proper user name and password to access the server. All of the student files on the server are encrypted. What is this called?",
+    "options": [
+      "Layered security",
+      "Defense in depth",
+      "Overkill",
+      "Organizational policy",
+      "Information security"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "222",
+    "type": "abcd",
+    "text": "Your IT department is adding a firewall to the network. What type of protection is the department adding?",
+    "options": [
+      "Data access",
+      "Application access",
+      "Physical access",
+      "User control",
+      "Network access"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "223",
+    "type": "abcd",
+    "text": "What kind of threat renders a system inoperative or limits its capability to operate?",
+    "options": [
+      "Unauthorized access",
+      "Theft and fraud",
+      "Denial of service",
+      "Forceful",
+      "Passive"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "224",
+    "type": "abcd",
+    "text": "A system that has been accessed illegally is a victim of",
+    "options": [
+      "theft and fraud",
+      "unauthorized access",
+      "careless behavior",
+      "denial of service",
+      "automation tools"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "225",
+    "type": "abcd",
+    "text": "If a virus is embedded in a legitimate file, they are often called a(n)",
+    "options": [
+      "worm",
+      "hack",
+      "Trojan horse",
+      "theft",
+      "active content"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "226",
+    "type": "abcd",
+    "text": "What is the term for when software is installed on a computer without authorization and encrypts files and demands payments in bitcoin before the password to encrypt the files will be provided?",
+    "options": [
+      "Hacking",
+      "Malicious act",
+      "Worm",
+      "Ransomware",
+      "Trojan"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "227",
+    "type": "abcd",
+    "text": "Who usually perpetrates unauthorized access?",
+    "options": [
+      "A hacker",
+      "Organization insiders",
+      "Students",
+      "Government agencies",
+      "Customers"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "228",
+    "type": "abcd",
+    "text": "You recently noticed that your personal information has been altered on your university web account. You know that you did not make any changes and the registrar's office has no record of their office making changes. What type of unauthorized access are you a victim of?",
+    "options": [
+      "Passive",
+      "Recording",
+      "Active",
+      "Smurfing",
+      "Spoofing"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "229",
+    "type": "abcd",
+    "text": "What type of unauthorized access consists of simply accessing records or listening to transmissions on a network?",
+    "options": [
+      "Hacking",
+      "Active",
+      "Modifying",
+      "Passive",
+      "Illegal"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "230",
+    "type": "abcd",
+    "text": "What term is used to refer to someone (or something) pretending to be someone else (or another computer)?",
+    "options": [
+      "Phishing",
+      "Smurfing",
+      "Porting",
+      "Spoofing",
+      "Break-in"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "231",
+    "type": "abcd",
+    "text": "What is a common tactic hackers use to allow themselves re-access to a system?",
+    "options": [
+      "Backdoor",
+      "Trap door",
+      "Keystroke capture",
+      "Rootkit",
+      "Access file"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "232",
+    "type": "abcd",
+    "text": "When considering security threats it is very important to consider ___ and ___ of the threat on the organization.",
+    "options": [
+      "prevalence, impact",
+      "impact, theft",
+      "repudiation, availability",
+      "authenticity, availability",
+      "theft, prevalence"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "233",
+    "type": "abcd",
+    "text": "Using a unique username and a complicated password is one possible method to verify that a user is who they say they are. What type of goal is this?",
+    "options": [
+      "Non-repudiation",
+      "CIA",
+      "Availability",
+      "Authenticity",
+      "Privileges"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "234",
+    "type": "abcd",
+    "text": "Military and Department of Defense employees are required to use a Common Access Card to gain access to military and DoD computers. What level of user access has the DoD implemented?",
+    "options": [
+      "Knowledge",
+      "Trait",
+      "Possession",
+      "Physical",
+      "Logical"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "235",
+    "type": "abcd",
+    "text": "Biometrics are primarily used for one of two things. What are they?",
+    "options": [
+      "Non-repudiation, authentication",
+      "Fingerprint recognition, iris recognition",
+      "Authentication, identification",
+      "Account access, recognition",
+      "User rights, printing services"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "236",
+    "type": "abcd",
+    "text": "What is the term for a computer or a router that controls access in and out of the organization's networks, applications, and computers?",
+    "options": [
+      "Switch",
+      "Firewall",
+      "Bridge",
+      "Gateway",
+      "Hub"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "237",
+    "type": "abcd",
+    "text": "What are the two types of cryptography systems used in encryption today?",
+    "options": [
+      "Accurate, accessible",
+      "Threat, solution",
+      "Analog, digital",
+      "Private, public",
+      "Asymmetric, symmetric"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "238",
+    "type": "abcd",
+    "text": "Encryption is not only used to protect data transmissions, but it can also be used to:",
+    "options": [
+      "protect data on servers",
+      "lock out users",
+      "identify viruses",
+      "update email",
+      "take photographs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "239",
+    "type": "abcd",
+    "text": "A connection that uses encryption and other channels to provide a secured channel over an open wire connection is called a(n):",
+    "options": [
+      "Virtual private network",
+      "smpt network",
+      "Symmetric network",
+      "Bridged network",
+      "Switched network"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "240",
+    "type": "abcd",
+    "text": "When you shop online, what is an indication that the transaction is secure?",
+    "options": [
+      "http://",
+      "ftp://",
+      "smtp",
+      "https://",
+      "POP3"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "241",
+    "type": "abcd",
+    "text": "Most antivirus programs are ___ which means that they detect viruses after an infection.",
+    "options": [
+      "proactive",
+      "reactive",
+      "reactionary",
+      "demonstrative",
+      "descriptive"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "242",
+    "type": "abcd",
+    "text": "What is a more recent and more powerful encryption algorithm widely available in most routers?",
+    "options": [
+      "WEP",
+      "https",
+      "Symmetric encryption",
+      "Stealth",
+      "WPA"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "243",
+    "type": "abcd",
+    "text": "What is the process of identifying, assessing and prioritizing the security risks an organization may face?",
+    "options": [
+      "Risk management",
+      "Virus Risk",
+      "Wi-Fi Protected Access",
+      "Security",
+      "Preventative Controls"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "244",
+    "type": "abcd",
+    "text": "Recognizable bit patterns of a virus are known as what?",
+    "options": [
+      "Virus signature",
+      "Zero-day viruses",
+      "Stealth viruses",
+      "Trojan horses",
+      "Virus fingerprints"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "245",
+    "type": "abcd",
+    "text": "What types of viruses propagate through the Internet with no user intervention?",
+    "options": [
+      "Worms",
+      "Virus hoaxes",
+      "Zero-day viruses",
+      "Stealth viruses",
+      "Trojan horses"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "246",
+    "type": "abcd",
+    "text": "___ refers to hackers that try to find information that, if revealed, will advance human causes.",
+    "options": [
+      "Hactivism",
+      "Anonymous",
+      "Black-hat hacker",
+      "Political hacking",
+      "Government-sponsored hacking"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "247",
+    "type": "abcd",
+    "text": "What is software that monitors transmissions, capturing unauthorized data of interest called?",
+    "options": [
+      "Spyware",
+      "Sniffer",
+      "Spoofing software",
+      "Smurfing software",
+      "Backdoors"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "248",
+    "type": "abcd",
+    "text": "What is software that allows hackers to have unfettered access to everything on the system, including adding, deleting, and copying files called?",
+    "options": [
+      "Spyware",
+      "Sniffers",
+      "Keystroke capture programs",
+      "Rootkits",
+      "Backdoors"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "249",
+    "type": "abcd",
+    "text": "___ involves making sure that data are consistent and complete.",
+    "options": [
+      "Integrity",
+      "Availability",
+      "Confidentiality",
+      "Authenticity",
+      "Non-repudiation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "250",
+    "type": "abcd",
+    "text": "A Web merchant wants to ensure that people cannot deny that they entered into a transaction, so they starting using digital signatures and encryption as part of their transaction processing. This is an example of what?",
+    "options": [
+      "Non-repudiation",
+      "Integrity",
+      "Availability",
+      "Confidentiality",
+      "Authenticity"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "251",
+    "type": "abcd",
+    "text": "What is the main solution used to prevent unauthorized access to systems, data, and applications?",
+    "options": [
+      "Passwords",
+      "Biometrics",
+      "Firewalls",
+      "Anti-virus software",
+      "User profiles"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "252",
+    "type": "abcd",
+    "text": "Which of the following refers to security solutions that protect access to systems, applications, or data by ensuring users or systems are authenticated and allowed to have such access?",
+    "options": [
+      "Physical access controls",
+      "System access controls",
+      "User profiles",
+      "Account management",
+      "Logical access controls"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "253",
+    "type": "abcd",
+    "text": "When someone logs into a website, such as Google, and it requires them to enter both password and a code sent to their smartphone, this is referred to as what?",
+    "options": [
+      "Common Sense",
+      "Two-Factor Authentication",
+      "Defense in Depth",
+      "Phishing Protection",
+      "Malware Protection"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "254",
+    "type": "abcd",
+    "text": "Everyone has to be concerned not only about their own information privacy, but also about the information privacy of which of the following?",
+    "options": [
+      "Customers",
+      "Employees",
+      "Business partners",
+      "Students",
+      "All of the above"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "255",
+    "type": "abcd",
+    "text": "What are cookies?",
+    "options": [
+      "Review IP address to track online browsing",
+      "Small text files that store information",
+      "Hidden application to record keystrokes",
+      "Malware designed to slow down your PC",
+      "Program offered by an organization which post rules"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "256",
+    "type": "abcd",
+    "text": "What type of hidden collection approach tracks online browsing behavior?",
+    "options": [
+      "Cookies",
+      "Key logger",
+      "Spyware",
+      "Trojan Horse",
+      "Clickstream data"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "257",
+    "type": "abcd",
+    "text": "___ refers to data being used for other functions beyond those purposes for which they were collected.",
+    "options": [
+      "Scope creep",
+      "Opt-out",
+      "Function creep",
+      "Privacy",
+      "Cookies"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "258",
+    "type": "abcd",
+    "text": "You are asked to provide your location and email address when downloading iTunes from the Apple site. You are also prompted to check a box if you would like any Apple News updates. This checkbox allows you to do what?",
+    "options": [
+      "Create account",
+      "Opt-in",
+      "Opt-out",
+      "Enable cookie manager",
+      "Identify data collection threat"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "259",
+    "type": "abcd",
+    "text": "A study published in 2009 shows that ___ methods for stealing personal information are more popular than ___ methods.",
+    "options": [
+      "technology driven, low-tech",
+      "high-tech, social",
+      "advanced, remedial",
+      "low-tech, technologydriven-",
+      "natural, fake"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "260",
+    "type": "abcd",
+    "text": "What is identity theft?",
+    "options": [
+      "One uses another person's account to communicate.",
+      "Attempt by industry leaders to self-police themselves.",
+      "One uses another person's personal information for fraudulent activities.",
+      "Inaccuracy in personal data.",
+      "Restricted access to personal information"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "261",
+    "type": "abcd",
+    "text": "The best way for someone to protect themselves from identity theft is to follow basic security guidelines and ___.",
+    "options": [
+      "laws",
+      "ethics",
+      "rules",
+      "common sense",
+      "definitions"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "262",
+    "type": "abcd",
+    "text": "A privacy policy on a website is more about the ___ than the technology.",
+    "options": [
+      "policy",
+      "content",
+      "protection",
+      "law",
+      "ethics"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "263",
+    "type": "abcd",
+    "text": "What tools and techniques, rather than technologies, are available to protect you online?",
+    "options": [
+      "Cookie managers",
+      "Privacy policy and seals",
+      "Cookies",
+      "Spyware",
+      "Surveillance"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "264",
+    "type": "abcd",
+    "text": "What type of information can be stored in cookies?",
+    "options": [
+      "IP address",
+      "Domain",
+      "Length of time spent on a webpage",
+      "Password",
+      "All of the above"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "265",
+    "type": "abcd",
+    "text": "What does an industry generally create in an attempt to avoid government regulations?",
+    "options": [
+      "Laws",
+      "Guidelines",
+      "Ethical",
+      "Self-regulation",
+      "Protection"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "266",
+    "type": "abcd",
+    "text": "Privacy policies and privacy seals are considered ___ mechanisms for information privacy.",
+    "options": [
+      "self-regulation",
+      "legal",
+      "guideline",
+      "protection",
+      "security"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "267",
+    "type": "abcd",
+    "text": "What government privacy act protects your medical records from others?",
+    "options": [
+      "CIPA",
+      "COPPA",
+      "FERPA",
+      "HIPAA",
+      "GLBA"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "268",
+    "type": "abcd",
+    "text": "A faculty member receives a phone call from the parent of a student. The parent inquires about the grade of the student on the last exam. If the instructor discloses any information, that instructor would violate what privacy act?",
+    "options": [
+      "CIPA",
+      "FERPA",
+      "COPPA",
+      "HIPAA",
+      "GLBA"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "269",
+    "type": "abcd",
+    "text": "With regards to PAPA, what reflects the confidentiality of the data collected?",
+    "options": [
+      "Privacy",
+      "Accuracy",
+      "Property",
+      "Accessibility",
+      "Reliability"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "270",
+    "type": "abcd",
+    "text": "An online email account that you have prompts you to verify that your personal information is correct. This organization is practicing which aspect of PAPA?",
+    "options": [
+      "Accuracy",
+      "Privacy",
+      "Property",
+      "Accessibility",
+      "Reliability"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "271",
+    "type": "abcd",
+    "text": "Often times when signing up for a new account, there is a statement that includes who has access to the information you are sharing. What aspect of PAPA is being implemented?",
+    "options": [
+      "Accessibility",
+      "Privacy",
+      "Accuracy",
+      "Property",
+      "Reliability"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "272",
+    "type": "abcd",
+    "text": "Often times there are questions about using online services when conducting research or proprietary business. Those involved are often concerned about who owns the actual data that resides in the cloud. What aspect of PAPA would be called upon to ease these concerns?",
+    "options": [
+      "Privacy",
+      "Accuracy",
+      "Accessibility",
+      "Reliability",
+      "Property"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "273",
+    "type": "abcd",
+    "text": "What government privacy act prevents websites from collecting personally identifiable information from children without parental consent?",
+    "options": [
+      "CIPA",
+      "FERPA",
+      "HIPAA",
+      "COPPA",
+      "GLBA"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "274",
+    "type": "abcd",
+    "text": "What government privacy act regulates the use of private information by financial institutions?",
+    "options": [
+      "GLBA",
+      "CIPA",
+      "COPPA",
+      "FERPA",
+      "HIPAA"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "275",
+    "type": "abcd",
+    "text": "Which of the following is not part of the Fair Information Practices principles?",
+    "options": [
+      "Use/Repudiation",
+      "Notice/Awareness",
+      "Choice/Consent",
+      "Access/Participation",
+      "Integrity/Security"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "276",
+    "type": "abcd",
+    "text": "Which of the following is not a cost of privacy breaches upon an organization?",
+    "options": [
+      "Loss of customers",
+      "Cost of repairing the breach",
+      "Compensate customers for ID theft",
+      "Loss of goodwill",
+      "Loss of intellectual property"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "277",
+    "type": "abcd",
+    "text": "Who is responsible for ensuring that privacy policies are respected?",
+    "options": [
+      "The customer",
+      "The company",
+      "The FEC",
+      "The FTC",
+      "The FIP"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "278",
+    "type": "abcd",
+    "text": "When installing the latest version of Internet Explorer, a dialogue box pops up with a box checked telling you that Bing will be your automatic search provider. You have the opportunity to change this selection before continuing. This checkbox allows you to do what?",
+    "options": [
+      "Opt-in",
+      "Create account",
+      "Opt-out",
+      "Enable cookie manager",
+      "Identify data collection threat"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "279",
+    "type": "abcd",
+    "text": "With regards to PAPA, what reflects that the data about you is what it is supposed to be?",
+    "options": [
+      "Privacy",
+      "Property",
+      "Accessibility",
+      "Accuracy",
+      "Reliability"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "280",
+    "type": "abcd",
+    "text": "With regards to PAPA, what reflects the ownership of the data about you?",
+    "options": [
+      "Privacy",
+      "Accuracy",
+      "Property",
+      "Accessibility",
+      "Reliability"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "281",
+    "type": "abcd",
+    "text": "With regards to PAPA, what reflects the access to the information systems and the data they hold about you?",
+    "options": [
+      "Privacy",
+      "Accuracy",
+      "Accessibility",
+      "Property",
+      "Reliability"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "282",
+    "type": "abcd",
+    "text": "Websites often request information about you. You have a choice as to whether or not you provide this to them. What aspect of PAPA is being implemented?",
+    "options": [
+      "Privacy",
+      "Accuracy",
+      "Property",
+      "Accessibility",
+      "Reliability"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "283",
+    "type": "abcd",
+    "text": "Which of the following represents the \"P\" in the PLUS ethical decision-making process?",
+    "options": [
+      "Privacy",
+      "Public",
+      "Policies",
+      "Personal",
+      "Probable"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "284",
+    "type": "abcd",
+    "text": "Which of the following represents the \"L\" in the PLUS ethical decision-making process?",
+    "options": [
+      "Losses",
+      "Looseness",
+      "Latency",
+      "Literal",
+      "Laws"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "285",
+    "type": "abcd",
+    "text": "Which of the following is NOT a step in the ethical decision-making process described in the text?",
+    "options": [
+      "Identify alternatives",
+      "Define the problem",
+      "Evaluate the decision",
+      "Minimize the impact of the decision",
+      "Make the decision"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "286",
+    "type": "abcd",
+    "text": "What search engine allows you to anonymously search the Internet?",
+    "options": [
+      "Google",
+      "Bing",
+      "Yahoo!",
+      "DuckDuckGo",
+      "PrivateSearch"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "287",
+    "type": "abcd",
+    "text": "Which dimension of software development is related to user requirements?",
+    "options": [
+      "Time",
+      "Quality",
+      "Development",
+      "Cost",
+      "Methodologies"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "288",
+    "type": "abcd",
+    "text": "What is the term for the framework for planning, structuring, and controlling software projects?",
+    "options": [
+      "Software development methodologies",
+      "Requirements",
+      "Documentation",
+      "Development",
+      "Research and design"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "289",
+    "type": "abcd",
+    "text": "The outputs of one step in the traditional SDLC flow as inputs into the next step. Because of this it is said to follow what type of method?",
+    "options": [
+      "Step",
+      "Flow",
+      "Design",
+      "Absolute",
+      "Waterfall"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "290",
+    "type": "abcd",
+    "text": "Which of the following best describes the systems development life cycle (SDLC)?",
+    "options": [
+      "A disciplined approach to systems development",
+      "A process to test new applications",
+      "The documentation an end user follows to operate a system",
+      "An approach to risk management of developing new software",
+      "An analysis of industry systems"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "291",
+    "type": "abcd",
+    "text": "Which phase of SDLC begins the process?",
+    "options": [
+      "Requirements",
+      "Development",
+      "Planning",
+      "Implementation",
+      "Maintenance"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "292",
+    "type": "abcd",
+    "text": "What documents the scope of the project, identifies major tasks and resources and describes any interrelationships with other projects?",
+    "options": [
+      "Feasibility analysis",
+      "Project management",
+      "Project initiation",
+      "User documentation",
+      "State of Work"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "293",
+    "type": "abcd",
+    "text": "The sales department has a requirement that the e-commerce site remains up 99% of the time. What type of requirement is this?",
+    "options": [
+      "Functional",
+      "Required",
+      "Non-functional",
+      "Initiation",
+      "Analysis"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "294",
+    "type": "abcd",
+    "text": "What describes a series of actions that result in an outcome for an actor?",
+    "options": [
+      "Use case",
+      "Outsourcing",
+      "Requirements",
+      "Planning",
+      "Development"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "295",
+    "type": "abcd",
+    "text": "What is the main focus of the design phase of the SDLC?",
+    "options": [
+      "Desired level of performance",
+      "Construction of the system",
+      "Placing the system in production",
+      "Integration",
+      "How the system will satisfy requirements"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "296",
+    "type": "abcd",
+    "text": "If the integration plan is to implement a new system while the existing system is still running, what type of integration plan would you be following?",
+    "options": [
+      "Direct Changeover",
+      "Parallel Operation",
+      "Phased implementation",
+      "Pilot Operation",
+      "Use Case"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "297",
+    "type": "abcd",
+    "text": "The systems development committee has chosen to implement the new system in a limited number of sites based on location. What type of integration plan is being implemented here?",
+    "options": [
+      "Direct Changeover",
+      "Parallel Operation",
+      "Pilot Operation",
+      "Use Case",
+      "Phased implementation"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "298",
+    "type": "abcd",
+    "text": "Which phase of SDLC involves fixing any problems that are uncovered and may involve modifying the program to meet new needs?",
+    "options": [
+      "Planning",
+      "Requirements",
+      "Maintenance",
+      "Development",
+      "Implementation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "299",
+    "type": "abcd",
+    "text": "What is the focus of Rapid Application Development (RAD)?",
+    "options": [
+      "Creating technically perfect systems",
+      "Filling organizational needs",
+      "Bypassing stakeholder input",
+      "Creating bug free software",
+      "Using a direct changeover integration"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "300",
+    "type": "abcd",
+    "text": "___ software is built from scratch using few commercially-obtained components.",
+    "options": [
+      "COTS",
+      "Custom-built",
+      "Developed",
+      "Open source",
+      "Hybrid"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "301",
+    "type": "abcd",
+    "text": "What type of outsourcing allows organizations to meet staffing needs without the longterm costs?",
+    "options": [
+      "Selective outsourcing",
+      "Project-based outsourcing",
+      "Personnel outsourcing",
+      "Application outsourcing",
+      "Complete outsourcing"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "302",
+    "type": "abcd",
+    "text": "Which of the following is not an advantage of outsourcing?",
+    "options": [
+      "Potential cost savings",
+      "Focus on core activities",
+      "Loss of internal competencies",
+      "Potential for 24 hour productivity",
+      "Shifting fixed costs to variable costs"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "303",
+    "type": "abcd",
+    "text": "Which of the following is an advantage of outsourcing?",
+    "options": [
+      "Becoming dependent on service provider",
+      "Lower morale of remaining workers",
+      "Confidentiality compromised",
+      "Effective way to manage capacity",
+      "Loss of internal competencies"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "304",
+    "type": "abcd",
+    "text": "Using a vendor that provides services from a location outside a client's region is known as:",
+    "options": [
+      "Onshore outsourcing",
+      "Nearshore outsourcing",
+      "Offshore outsourcing",
+      "Alien outsourcing",
+      "International outsourcing"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "305",
+    "type": "abcd",
+    "text": "Which type of outsourcing is less likely to bring about public backlash?",
+    "options": [
+      "Offshore outsourcing",
+      "Onshore outsourcing",
+      "Nearshore outsourcing",
+      "Alien outsourcing",
+      "International outsourcing"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "306",
+    "type": "abcd",
+    "text": "When planning a project, it is determined that the investment in the proposed project will not result in any profit. Which feasibility issue is this related to?",
+    "options": [
+      "Technical",
+      "Organizational",
+      "Legal",
+      "Ethical",
+      "Economic"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "307",
+    "type": "abcd",
+    "text": "When planning a project, it is determined that the proposed project does not line up with existing strategies and practices. Which feasibility issue is this related to?",
+    "options": [
+      "Technical",
+      "Economic",
+      "Legal",
+      "Organizational",
+      "Ethical"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "308",
+    "type": "abcd",
+    "text": "What type of requirements describe the constraints on the system?",
+    "options": [
+      "Functional",
+      "Documented",
+      "Non-functional",
+      "Use Case",
+      "Input"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "309",
+    "type": "abcd",
+    "text": "The university has a requirement that students must be allowed to view course offerings and register for classes that have empty seats. What type of requirement is this?",
+    "options": [
+      "Non-functional",
+      "Required",
+      "Functional",
+      "Initiation",
+      "Analysis"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "310",
+    "type": "abcd",
+    "text": "During which phase of the SDLC are the outputs of the design phase converted into the actual information system?",
+    "options": [
+      "Requirements",
+      "Design",
+      "Implementation",
+      "Development",
+      "Maintenance"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "311",
+    "type": "abcd",
+    "text": "During which phase of the SDLC is the system made operational in a production environment?",
+    "options": [
+      "Requirements",
+      "Design",
+      "Development",
+      "Implementation",
+      "Maintenance"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "312",
+    "type": "abcd",
+    "text": "___ software is a complete or nearly complete solution obtained from a third party.",
+    "options": [
+      "Custom-built",
+      "Developed",
+      "COTS",
+      "Open source",
+      "Hybrid"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "313",
+    "type": "abcd",
+    "text": "What is the human-readable form of a software program?",
+    "options": [
+      "Source code",
+      "Executable code",
+      "Custom-built software",
+      "Open source software",
+      "Compiled code"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "314",
+    "type": "abcd",
+    "text": "A local university contracted with IBM to implement a new database system, which the university would then administer and run. This is an example of what type of outsourcing?",
+    "options": [
+      "Application",
+      "Personnel",
+      "Process-based",
+      "Consultant",
+      "Project-based"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "315",
+    "type": "abcd",
+    "text": "A local business decided it was worthwhile to outsource their payroll and human resources to ADP. This is an example of what type of outsourcing?",
+    "options": [
+      "Application",
+      "Personnel",
+      "Process-based",
+      "Project-based",
+      "Consultant"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "316",
+    "type": "abcd",
+    "text": "What is a series of steps or tasks required to achieve a specific goal?",
+    "options": [
+      "Guidelines",
+      "Rules",
+      "Law",
+      "Ethics",
+      "Process"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "317",
+    "type": "abcd",
+    "text": "What concept is a key characteristic of processes?",
+    "options": [
+      "Production",
+      "Customer relationships",
+      "Enterprise resource",
+      "\"All or nothing\"",
+      "Process mode"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "318",
+    "type": "abcd",
+    "text": "Processes often extend across many ___ boundaries.",
+    "options": [
+      "organizational",
+      "integrated",
+      "virtual",
+      "partnered",
+      "practice"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "319",
+    "type": "abcd",
+    "text": "Sara just began working for a new company and her boss has given her a flow chart to study so that she can better understand the processes of the organization. What function has the organization completed to have such a chart?",
+    "options": [
+      "SDLC",
+      "Registration",
+      "Gantt chart",
+      "Process modeling",
+      "Contracting"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "320",
+    "type": "abcd",
+    "text": "The bottom line of process modeling is to:",
+    "options": [
+      "use front office systems to track processes",
+      "understand the various processes that occur at different organizational levels",
+      "develop network infrastructure",
+      "identify file management systems",
+      "connect to influential people that can advise strategic plans"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "321",
+    "type": "abcd",
+    "text": "A process model does not have to be used for descriptive purposes, it can also be",
+    "options": [
+      "explanatory",
+      "derogatory",
+      "imaginative",
+      "helpful",
+      "simple"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "322",
+    "type": "abcd",
+    "text": "Which of the following is not one of the tools process modeling languages?",
+    "options": [
+      "Traditional process modeling languages",
+      "Object-oriented languages",
+      "Hypertext markup languages",
+      "Dynamic process modeling languages",
+      "Process integration languages"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "323",
+    "type": "abcd",
+    "text": "During process improvement, once business processes are properly modeled, they can be",
+    "options": [
+      "visible",
+      "shared",
+      "defined",
+      "reviewed",
+      "analyzed"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "324",
+    "type": "abcd",
+    "text": "It is important to realize that BPR often involves ___ the way tasks are performed instead of ___ tasks.",
+    "options": [
+      "changing, limiting",
+      "developing, eradicating",
+      "changing, automating",
+      "organizing, automating",
+      "identifying, creating"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "325",
+    "type": "abcd",
+    "text": "John has been working on a BPR team to examine some processes within his organization. New laws have required some changes in his industry. What type of goal is this team working toward?",
+    "options": [
+      "Effectiveness",
+      "Efficiency",
+      "Internal control",
+      "Compliance",
+      "Legal"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "326",
+    "type": "abcd",
+    "text": "While Patricia is listening to discussions about assembling the widgets at her factory management meeting, she identifies a few key points that would allow for a quicker finished product. What type of BPR goal is she working towards?",
+    "options": [
+      "Efficiency",
+      "Effectiveness",
+      "Internal control",
+      "Compliance",
+      "Legal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "327",
+    "type": "abcd",
+    "text": "While working in the Accounts Payable Department you have noticed that the Assistant Director has been paying some bills without an invoice. You voice your concerns to a newly created BPR team and the process is tweaked to require a proper invoice for payment. What type of reengineering goal did you help achieve?",
+    "options": [
+      "Effectiveness",
+      "Efficiency",
+      "Internal control",
+      "Compliance",
+      "Legal"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "328",
+    "type": "abcd",
+    "text": "A very important part of the redesign process is ensuring that there are ___ and ___ to ensure that improvements are indeed being made.",
+    "options": [
+      "goals, thresholds",
+      "designs, documentation",
+      "opportunities, strengths",
+      "metrics, measurements",
+      "none of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "329",
+    "type": "abcd",
+    "text": "The Business Process Redesign effort is a(n) ___ process where what is done or found in later stages may result in the need to revisit earlier stages.",
+    "options": [
+      "comprehensive",
+      "creative",
+      "direct",
+      "total",
+      "iterative"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "330",
+    "type": "abcd",
+    "text": "What does Business Process reengineering begin with?",
+    "options": [
+      "Analysis of the organization's strategic goals",
+      "Clear vision of the goal of the redesign",
+      "Identification of organizational cost centers",
+      "Hiring of an outside consulting firm",
+      "An immediate spending freeze"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "331",
+    "type": "abcd",
+    "text": "The result of a redesigned business process often means ___ ways of doing business.",
+    "options": [
+      "performance based",
+      "redesigned",
+      "streamlined",
+      "managed",
+      "cumbersome"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "332",
+    "type": "abcd",
+    "text": "One way to categorize impacts of change is whether they represent changes that ___, ___, or ___ organizations.",
+    "options": [
+      "automate, informate, transform",
+      "automate, create, transform",
+      "change, recreate, redirect",
+      "add, modify, delete",
+      "update, reorganize, streamline"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "333",
+    "type": "abcd",
+    "text": "A new process has been adopted at your university where a student can electronically submit a drop request for a particular class. After the drop request is submitted, the instructor and department head are notified via email. After they approve the drop request, notification is sent to the registrar. What level of change is this?",
+    "options": [
+      "Informate",
+      "Transform",
+      "Recreate",
+      "Automate",
+      "Abandon"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "334",
+    "type": "abcd",
+    "text": "A new system at your university is able to give details on a course registration in real time on your PC, Laptop, and phone. What level of change is this?",
+    "options": [
+      "Informate",
+      "Automate",
+      "Transform",
+      "Recreate",
+      "Abandon"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "335",
+    "type": "abcd",
+    "text": "After working at the same firm for 3 years, your senior leadership has developed a process that completely reworks how your job is done. What level of change is this?",
+    "options": [
+      "Automate",
+      "Informate",
+      "Recreate",
+      "Abandon",
+      "Transform"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "336",
+    "type": "abcd",
+    "text": "What are the tasks that make up every business process called?",
+    "options": [
+      "Sub-processes",
+      "Steps",
+      "Processes",
+      "Phases",
+      "Models"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "337",
+    "type": "abcd",
+    "text": "Software that helps analysts describe business processes and create business process models are known as what?",
+    "options": [
+      "Process modeling tools",
+      "Data flow diagram tools",
+      "Entity relationship tools",
+      "Data modeling tools",
+      "Role Activity Diagrams"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "338",
+    "type": "abcd",
+    "text": "Which of the following is not a process modeling software product?",
+    "options": [
+      "AnalystView",
+      "Visio Modeling Software",
+      "Business Process Support",
+      "Business Process Management",
+      "Business Process Excellence"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "339",
+    "type": "abcd",
+    "text": "What is an older, large application that may be mission critical?",
+    "options": [
+      "Legacy system",
+      "Archaic system",
+      "Antiquated system",
+      "COBOL",
+      "Mainframe system"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "340",
+    "type": "abcd",
+    "text": "Which of the following is not a question that managers performing Business Process Redesign efforts should ask?",
+    "options": [
+      "What are our key business processes?",
+      "Do we have to execute each process?",
+      "How can we use information technologies to perform these processes in better ways?",
+      "What are the likely impacts of the business process redesign?",
+      "What can we do to make this process less expensive?"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "341",
+    "type": "abcd",
+    "text": "What type of information system would executives typically be interested in using for decision making?",
+    "options": [
+      "Strategic",
+      "Tactical",
+      "Operational",
+      "Functional",
+      "Web-based"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "342",
+    "type": "abcd",
+    "text": "The Human Resources department has an information system that helps them gather information on employees. What type of perspective is represented in this example?",
+    "options": [
+      "Hierarchical",
+      "Process",
+      "Redundant",
+      "Strategic",
+      "Functional"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "343",
+    "type": "abcd",
+    "text": "In contrast to ___, ERP applications make accessing information easier by providing a central information repository.",
+    "options": [
+      "custom applications",
+      "off the shelf applications",
+      "data warehouses",
+      "database management systems",
+      "legacy systems"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "344",
+    "type": "abcd",
+    "text": "What is the biggest challenge with ERP systems?",
+    "options": [
+      "Efficiency of the system",
+      "Cost of the implementation",
+      "Customer support",
+      "Production time lost",
+      "Customizing it to the needs of the organization"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "345",
+    "type": "abcd",
+    "text": "What is the largest benefit of a successfully implemented ERP system?",
+    "options": [
+      "Customer support",
+      "Cost",
+      "Virtualization",
+      "Efficiency",
+      "Return on investment"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "346",
+    "type": "abcd",
+    "text": "Which of the following produces or delivers goods or services right when they are needed?",
+    "options": [
+      "Just-in-time inventory",
+      "Direct sales",
+      "Knowledge",
+      "Custom off the shelf",
+      "Sales tracking"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "347",
+    "type": "abcd",
+    "text": "What is a primary focus of supply chain management (SCM)?",
+    "options": [
+      "Increased level of customer support",
+      "Sales tracking",
+      "Inventory cost reduction",
+      "Outsourcing manufacturing",
+      "Unified communication"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "348",
+    "type": "abcd",
+    "text": "Which of the following can be used to gain insights into the preferences of customers?",
+    "options": [
+      "ERP",
+      "CRM",
+      "CMS",
+      "SCM",
+      "BI"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "349",
+    "type": "abcd",
+    "text": "Which of the following best describes a system that helps an organization manage multiple interactions with its customers?",
+    "options": [
+      "Customer Intelligence",
+      "Customer Management System",
+      "Customer order Management",
+      "Customer Relationship Management",
+      "Customer enterprise warehouse"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "350",
+    "type": "abcd",
+    "text": "What aspect of the Customer Service Life Cycle creates customer awareness of the product or service?",
+    "options": [
+      "Transact",
+      "Engage",
+      "Fulfill",
+      "Service",
+      "Dismiss"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "351",
+    "type": "abcd",
+    "text": "The marketing department is attempting to determine the price of a new product the company is developing. What aspect of the Customer Service Life Cycle is the department working on?",
+    "options": [
+      "Engage",
+      "Fulfill",
+      "Service",
+      "Dismiss",
+      "Transact"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "352",
+    "type": "abcd",
+    "text": "The CRM that has been implemented for your organization is also integrated with the Supply Chain Management system. This means that as soon as an item is ordered from your ecommerce site, the supply chain is notified and production is notified. What phase of the Customer Service Life Cycle is being served in this example?",
+    "options": [
+      "Engage",
+      "Transact",
+      "Fulfill",
+      "Service",
+      "Dismiss"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "353",
+    "type": "abcd",
+    "text": "Many software organizations offer limited support at no charge for a period of time after purchase. What phase of the Customer Service Life Cycle is being served in this example?",
+    "options": [
+      "Engage",
+      "Transact",
+      "Fulfill",
+      "Dismiss",
+      "Service"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "354",
+    "type": "abcd",
+    "text": "While trying to research a paper for your philosophy class you notice that the circulation desk at your university library has a live chat option. You immediately think back to this course and correctly identify this as:",
+    "options": [
+      "Operational component of a CRM",
+      "Analytical component of a CRM",
+      "Component of ERP",
+      "Collaborative component of a CRM",
+      "Supply Chain Management"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "355",
+    "type": "abcd",
+    "text": "On a recent trip to my local grocery store, I noticed that ping pong balls are available for sale in the same aisle where beer and other spirits are sold. What component of a CRM likely made the management at this store consider placing these items next to each other?",
+    "options": [
+      "Operational",
+      "Collaborative",
+      "Direct",
+      "Unified",
+      "Analytical"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "356",
+    "type": "abcd",
+    "text": "Which of the following is not a benefit of a CRM:",
+    "options": [
+      "Customer backlash",
+      "Greater customer satisfaction",
+      "Improved customer relations",
+      "Maximized profits",
+      "Customer loyalty"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "357",
+    "type": "abcd",
+    "text": "What is letting customers store and manage information about themselves called?",
+    "options": [
+      "Customer Relationship Management",
+      "Supply Chain Management",
+      "Customer Managed Interaction",
+      "Enterprise Systems",
+      "Customer Loyalty Program"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "358",
+    "type": "abcd",
+    "text": "___ is the unification of business processes previously performed as separate activities, in order to create cohesive and streamlined business processes.",
+    "options": [
+      "Systems integration",
+      "Application integration",
+      "Process integration",
+      "Enterprise integration",
+      "Business integration"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "359",
+    "type": "abcd",
+    "text": "If your organization is interested in implementing a CRM and customization is a primary need, what type of CRM implementation is best for your organization?",
+    "options": [
+      "On-demand",
+      "On-premise",
+      "Pilot",
+      "Phased",
+      "Maintenance"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "360",
+    "type": "abcd",
+    "text": "Information systems that are built to meet the needs of individuals at a given level in the organization represent which perspective?",
+    "options": [
+      "Functional",
+      "Process",
+      "Stratified",
+      "Strategic",
+      "Hierarchical"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "361",
+    "type": "abcd",
+    "text": "Which of the following is not a disadvantage of an ERP system?",
+    "options": [
+      "They require an enormous amount of work.",
+      "They are expensive.",
+      "It may not work better than the previous system.",
+      "They may require redesigned business processes.",
+      "Users may resist implementation."
+    ],
+    "correct": 2
+  },
+  {
+    "id": "362",
+    "type": "abcd",
+    "text": "What is an information system that serves the needs of the individual called?",
+    "options": [
+      "Personal Information Systems",
+      "Enterprise Systems",
+      "Supply Chain Management System",
+      "DBMS",
+      "Content Management System"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "363",
+    "type": "abcd",
+    "text": "___ is when firms are able to maintain the lowest level of inventory while still being able to fulfill demand.",
+    "options": [
+      "Supply Chain Management",
+      "Just-in-time inventory",
+      "Inventory flow management",
+      "Inventory scheduling",
+      "Inventory capacity management"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "364",
+    "type": "abcd",
+    "text": "Which of the following is not a phase in the Customer Service Life Cycle?",
+    "options": [
+      "Engage",
+      "Transact",
+      "Fulfill",
+      "Dismiss",
+      "Service"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "365",
+    "type": "abcd",
+    "text": "The AARP, an organization that caters towards people over the age of 50, uses its members' information to place them into very small groups for the purpose of identifying marketing opportunities. This is an example of what?",
+    "options": [
+      "Customer profiling",
+      "Customer grouping",
+      "Customer segmentation",
+      "Client profiling",
+      "Client segmentation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "366",
+    "type": "abcd",
+    "text": "Amazon.com allows users the ability to create wish lists to track the items that they wish to purchase in the future or that they may share with others. This is an example of what?",
+    "options": [
+      "Customer Relationship Management",
+      "Supply Chain Management",
+      "Customer Service Life Cycle",
+      "Customer Loyalty Program",
+      "Customer Managed Interaction"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "367",
+    "type": "abcd",
+    "text": "What warehouse automation tool has replaced humans in completing physically demanding aspects of the job?",
+    "options": [
+      "Outsourcing",
+      "Computers",
+      "Virtualization",
+      "Robotics",
+      "Business Intelligence"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "368",
+    "type": "abcd",
+    "text": "What is the acronym for an e-business interaction between two businesses?",
+    "options": [
+      "B2C",
+      "G2C",
+      "B2B",
+      "C2C",
+      "BI"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "369",
+    "type": "abcd",
+    "text": "What is the acronym for when e-business interactions take place between a consumer and a business?",
+    "options": [
+      "B2B",
+      "C2B",
+      "G2C",
+      "Virtual Markets",
+      "B2C"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "370",
+    "type": "abcd",
+    "text": "When you purchase textbooks from Amazon.com, what type of e-business are you conducting?",
+    "options": [
+      "G2C",
+      "B2B",
+      "C2C",
+      "B2C",
+      "BI"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "371",
+    "type": "abcd",
+    "text": "When you submit your income taxes online, what type of e-business are you conducting?",
+    "options": [
+      "B2C",
+      "G2C",
+      "B2B",
+      "C2C",
+      "BI"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "372",
+    "type": "abcd",
+    "text": "Organizations that have both physical locations and operate an online business are called:",
+    "options": [
+      "Brick and mortar",
+      "Pure play",
+      "Bricks and clicks",
+      "Virtual store",
+      "Online commerce"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "373",
+    "type": "abcd",
+    "text": "Pure play companies do not have:",
+    "options": [
+      "physical stores",
+      "warehouses",
+      "supply chains",
+      "employees",
+      "corporate headquarters"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "374",
+    "type": "abcd",
+    "text": "What does \"pure play\" refer to?",
+    "options": [
+      "Clickable online ads",
+      "Online streaming of movies or TV",
+      "Organizations with only an online presence",
+      "Online video gaming",
+      "Online auction sites"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "375",
+    "type": "abcd",
+    "text": "A(n) ___ model describes how the organization functions and creates value.",
+    "options": [
+      "revenue",
+      "profit",
+      "business",
+      "virtual",
+      "organizational"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "376",
+    "type": "abcd",
+    "text": "An important B2C enabler that allows for users that use a wide variety of platforms to access businesses that also use different platforms is:",
+    "options": [
+      "Bandwidth",
+      "OS specific",
+      "Platform based",
+      "Interoperability",
+      "E-business"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "377",
+    "type": "abcd",
+    "text": "Which of the following best describes the concept of critical mass?",
+    "options": [
+      "Mass customization",
+      "Low cost development",
+      "Sufficient buyers to sustain business",
+      "Powerful web server",
+      "Sufficient bandwidth"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "378",
+    "type": "abcd",
+    "text": "___ has an impact on the downstream portion of the supply chain.",
+    "options": [
+      "E-channel expansion",
+      "Laying people off",
+      "E-channel compression",
+      "Distributor identification",
+      "Strategic planning"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "379",
+    "type": "abcd",
+    "text": "___ is the addition of intermediaries to a industry?",
+    "options": [
+      "E-channel compression",
+      "Disintermediation",
+      "Distributor identification",
+      "E-channel expansion",
+      "Strategic planning"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "380",
+    "type": "abcd",
+    "text": "What is the rate at which consumers browsing the website end up buying merchandise?",
+    "options": [
+      "Stickiness rate",
+      "Interaction rate",
+      "Conversion rate",
+      "Purchase rate",
+      "Committal rate"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "381",
+    "type": "abcd",
+    "text": "What is the electronic exchange of information between two or more organizations using a standard format?",
+    "options": [
+      "XML",
+      "SQL",
+      "HTML",
+      "C++",
+      "EDI"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "382",
+    "type": "abcd",
+    "text": "EDI refers to the ___ sharing of information between two businesses in a standard format.",
+    "options": [
+      "electronic",
+      "paper",
+      "classified",
+      "organized",
+      "direct"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "383",
+    "type": "abcd",
+    "text": "In terms of e-business, what is another term for marketplace?",
+    "options": [
+      "Trading floor",
+      "Clearinghouse",
+      "Market",
+      "Auction house",
+      "Exchange"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "384",
+    "type": "abcd",
+    "text": "What concept is being used when organizations pay the search engine owners only when someone clicks their link on the search results page?",
+    "options": [
+      "Search engine optimization",
+      "Click bait",
+      "Pay per click",
+      "Conversion rate payment",
+      "Flat rate"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "385",
+    "type": "abcd",
+    "text": "When you make a purchase using an app on your phone or tablet, what kind of ebusiness trend are you participating in?",
+    "options": [
+      "M-business",
+      "Personal shopping",
+      "Pure play",
+      "Search engine",
+      "Direct buy"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "386",
+    "type": "abcd",
+    "text": "In the term m-business, the m refers to:",
+    "options": [
+      "Multimedia",
+      "Marketing",
+      "Multidimensional",
+      "Mobile",
+      "Mass production"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "387",
+    "type": "abcd",
+    "text": "The Internet has been the contributor to a global platform where organizations across the world can compete for customers and gain access to new ___",
+    "options": [
+      "competitors",
+      "revenues",
+      "employees",
+      "Media",
+      "markets"
+    ],
+    "correct": 4
+  },
+  {
+    "id": "388",
+    "type": "abcd",
+    "text": "E-government options currently include paying taxes, but what is the future of egovernment (according to the text)?",
+    "options": [
+      "Download government forms",
+      "Social media",
+      "Voting",
+      "Renewing licenses",
+      "Reviewing proposed legislation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "389",
+    "type": "abcd",
+    "text": "An electronic means to conduct financial transactions such as payments is referred to as ___",
+    "options": [
+      "Electronic Data Interchange",
+      "Digital Funds Transfer",
+      "E-Commerce Payment",
+      "Electronic Funds Transfer",
+      "Payment Remittance Request"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "390",
+    "type": "abcd",
+    "text": "Which of the following is closest to the percentage of e-commerce retail sales as a percent of total retail sales in the United States?",
+    "options": [
+      "10%",
+      "15%",
+      "7%",
+      "20%",
+      "25%"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "391",
+    "type": "abcd",
+    "text": "Amazon.com is an example of what type of B2C e-business model?",
+    "options": [
+      "Infomediary",
+      "Online Retailing",
+      "Content Provider",
+      "Online Community",
+      "Exchanges"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "392",
+    "type": "abcd",
+    "text": "Kayak.com is an example of what type of B2C e-business model?",
+    "options": [
+      "Online Retailing",
+      "Content Provider",
+      "Infomediary",
+      "Online Community",
+      "Exchanges"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "393",
+    "type": "abcd",
+    "text": "What type of B2C e-business model offers a location for buyers and sellers to transact online with revenues coming from fees for sellers or buyers, or commission on sales?",
+    "options": [
+      "Exchanges",
+      "Online Retailing",
+      "Infomediary",
+      "Content Provider",
+      "Online Community"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "394",
+    "type": "abcd",
+    "text": "What type of electronic business represents traditional organizations with a physical location and no online business?",
+    "options": [
+      "Bricks and Clicks",
+      "Pure Play",
+      "Bricks and Mortar",
+      "Click Only",
+      "Consumer Facing"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "395",
+    "type": "abcd",
+    "text": "Which of the following is not a B2C e-business enabler?",
+    "options": [
+      "An easy-to-navigate website",
+      "A competitive marketplace",
+      "Sufficient network bandwidth",
+      "Interoperability",
+      "Critical Mass"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "396",
+    "type": "abcd",
+    "text": "Which of the following is not a format used for EDI?",
+    "options": [
+      "ANSI X.12",
+      "EDIFACT",
+      "XML",
+      "HTML",
+      "ebXML"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "397",
+    "type": "abcd",
+    "text": "Search engine results achieved by design and search engine optimization are known as",
+    "options": [
+      "Sponsored links",
+      "Organic links",
+      "Pay-per-click",
+      "Keyword bidding",
+      "Search engine optimization"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "398",
+    "type": "abcd",
+    "text": "Search engine results where companies pay for placement are known as",
+    "options": [
+      "Pay-per-click",
+      "Keyword bidding",
+      "Search engine optimization",
+      "Sponsored links",
+      "Organic links"
+    ],
+    "correct": 3
+  }
+]
